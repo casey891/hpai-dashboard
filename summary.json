@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-23",
  "poultry": {
   "since": "2022-02-08",
-  "latest": "2026-11-18",
-  "flocks": 2316,
-  "birds": 213879565,
+  "latest": "2026-11-20",
+  "flocks": 2319,
+  "birds": 213919255,
   "year": 2026,
-  "flocks_year": 330,
-  "birds_year": 28809907,
+  "flocks_year": 333,
+  "birds_year": 28849597,
   "flocks_30d": 30,
-  "birds_30d": 3727449,
+  "birds_30d": 3753459,
   "states_30d": [
    {
     "state": "Florida",
@@ -18,8 +18,8 @@
    },
    {
     "state": "California",
-    "flocks": 8,
-    "birds": 1398470
+    "flocks": 7,
+    "birds": 1398310
    },
    {
     "state": "Maryland",
@@ -28,8 +28,8 @@
    },
    {
     "state": "Oregon",
-    "flocks": 1,
-    "birds": 94200
+    "flocks": 3,
+    "birds": 94280
    },
    {
     "state": "Minnesota",
@@ -47,9 +47,9 @@
     "birds": 45000
    },
    {
-    "state": "Wisconsin",
-    "flocks": 2,
-    "birds": 13530
+    "state": "Washington",
+    "flocks": 5,
+    "birds": 39720
    },
    {
     "state": "Kansas",
@@ -67,14 +67,9 @@
     "birds": 1400
    },
    {
-    "state": "Washington",
-    "flocks": 4,
-    "birds": 110
-   },
-   {
     "state": "Montana",
-    "flocks": 3,
-    "birds": 80
+    "flocks": 2,
+    "birds": 60
    },
    {
     "state": "Texas",
@@ -92,6 +87,11 @@
     "birds": 40
    },
    {
+    "state": "Wisconsin",
+    "flocks": 1,
+    "birds": 30
+   },
+   {
     "state": "Ohio",
     "flocks": 1,
     "birds": 9
@@ -103,7 +103,7 @@
   "latest": "2026-11-14",
   "herds": 1235,
   "herds_year": 145,
-  "herds_30d": 43,
+  "herds_30d": 24,
   "states": 22,
   "states_30d": [
    "Washington",
@@ -111,8 +111,7 @@
    "Texas",
    "Indiana",
    "Oklahoma",
-   "Oregon",
-   "Colorado"
+   "Oregon"
   ]
  },
  "wild_birds": {
@@ -126,7 +125,7 @@
   "detections": 831
  },
  "egg_price": {
-  "date": "2026-11-20",
-  "dollars_per_dozen": 1.18
+  "date": "2026-11-23",
+  "dollars_per_dozen": 1.3
  }
 }
