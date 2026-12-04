@@ -1,102 +1,231 @@
 Date Detected,Collection Date,State,County,Species,Strain
-11/24/2026,10/17/2026,Montana,Teton,American wigeon,EA H5
-11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
+12/02/2026,11/23/2026,South Carolina,Charleston,Lesser scaup,EA H5
+12/02/2026,11/16/2026,Illinois,Cass,Mallard,EA H5
+12/02/2026,11/23/2026,Illinois,Jefferson,Gadwall,EA H5
+12/02/2026,11/23/2026,Illinois,Jefferson,Ring-necked duck,EA H5
+12/02/2026,11/13/2026,Wisconsin,Dodge,Mallard,EA H5
+12/02/2026,11/16/2026,Illinois,Cass,Northern pintail,EA H5
+12/02/2026,11/13/2026,Wisconsin,Vernon,Mallard,EA H5
+12/02/2026,11/15/2026,Illinois,Fayette,Mallard,EA H5
+12/02/2026,11/09/2026,Wisconsin,Oconto,Greater scaup,EA H5
+12/02/2026,11/19/2026,Missouri,Chariton,Gadwall,EA H5
+12/02/2026,11/18/2026,Washington,Skagit,Northern harrier,EA H5
+12/02/2026,11/23/2026,Illinois,Jefferson,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Mallard,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Green-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Blue-winged teal,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Mallard,EA H5
+12/01/2026,11/19/2026,Virginia,Essex,Mallard,EA H5
+11/30/2026,11/13/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/24/2026,Oklahoma,Cleveland,Cormorant (unidentified),EA H5
+11/30/2026,11/11/2026,Indiana,Bartholomew,Canada goose,EA H5
+11/30/2026,11/13/2026,Texas,Jefferson,Blue-winged teal,EA H5
+11/30/2026,11/13/2026,Texas,Jefferson,American wigeon,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Green-winged teal,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,American wigeon,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/20/2026,Minnesota,Washington,Northern harrier,EA H5
+11/30/2026,11/17/2026,Washington,Clark,Northern shoveler,EA H5
+11/30/2026,11/14/2026,Texas,Freestone,Green-winged teal,EA H5
+11/30/2026,11/14/2026,Texas,Freestone,Northern shoveler,EA H5
+11/30/2026,11/14/2026,Texas,Freestone,Mallard,EA H5
+11/30/2026,11/17/2026,Washington,Clark,Mallard,EA H5
+11/30/2026,11/17/2026,Washington,Clark,Green-winged teal,EA H5
+11/30/2026,11/15/2026,Washington,Walla Walla,American wigeon,EA H5
+11/30/2026,11/15/2026,Washington,Walla Walla,Mallard,EA H5
+11/30/2026,11/15/2026,Washington,Walla Walla,Green-winged teal,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/15/2026,Washington,Walla Walla,American wigeon,EA H5
+11/30/2026,11/17/2026,Washington,Clark,Northern pintail,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Blue-winged teal,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Green-winged teal,EA H5
+11/30/2026,11/15/2026,Texas,Freestone,Northern shoveler,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Green-winged teal,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/12/2026,Texas,Jefferson,Gadwall,EA H5
+11/30/2026,11/14/2026,Texas,Jefferson,Green-winged teal,EA H5
+11/30/2026,11/15/2026,Texas,Freestone,Northern shoveler,EA H5
+11/30/2026,11/15/2026,Texas,Freestone,Ring-necked duck,EA H5
+11/30/2026,11/15/2026,Texas,Freestone,Gadwall,EA H5
+11/27/2026,11/14/2026,California,Butte,Mallard,EA H5
+11/27/2026,11/09/2026,Missouri,St. Charles,Canada goose,EA H5
+11/27/2026,11/14/2026,California,Butte,Green-winged teal,EA H5
+11/27/2026,11/14/2026,California,Butte,Northern shoveler,EA H5
+11/27/2026,11/14/2026,California,Butte,Northern shoveler,EA H5
+11/27/2026,11/14/2026,California,Butte,Northern shoveler,EA H5
+11/27/2026,11/14/2026,California,Butte,American wigeon,EA H5
+11/27/2026,11/14/2026,California,Butte,Wood duck,EA H5
+11/27/2026,11/13/2026,California,Siskiyou,Northern pintail,EA H5
+11/27/2026,11/14/2026,California,Butte,Mallard,EA H5
+11/27/2026,11/14/2026,California,Butte,Ring-necked duck,EA H5
+11/27/2026,11/14/2026,California,Butte,Ring-necked duck,EA H5
+11/27/2026,11/14/2026,California,Butte,Ring-necked duck,EA H5
+11/27/2026,11/14/2026,California,Butte,Ring-necked duck,EA H5
+11/27/2026,11/11/2026,California,Sacramento,Northern pintail,EA H5
+11/27/2026,11/14/2026,California,Butte,Northern shoveler,EA H5
+11/27/2026,11/14/2026,California,Riverside,Green-winged teal,EA H5
+11/27/2026,11/05/2026,Missouri,St. Louis,Red-tailed hawk,EA H5
+11/27/2026,10/18/2026,Montana,Ravalli,Red-tailed hawk,EA H5
+11/27/2026,09/09/2026,Montana,Ravalli,Red-tailed hawk,EA H5
+11/27/2026,11/14/2026,California,Riverside,Gadwall,EA H5
+11/27/2026,11/14/2026,California,Riverside,Green-winged teal,EA H5
+11/27/2026,11/14/2026,California,Butte,American wigeon,EA H5
+11/27/2026,11/14/2026,California,Riverside,Green-winged teal,EA H5
+11/27/2026,11/16/2026,Washington,Skagit,Common raven,EA H5
+11/27/2026,11/14/2026,California,Riverside,Cinnamon teal,EA H5
+11/27/2026,11/14/2026,California,Riverside,Northern shoveler,EA H5
+11/27/2026,11/14/2026,California,Riverside,Gadwall,EA H5
+11/27/2026,11/13/2026,California,Siskiyou,Northern pintail,EA H5
+11/27/2026,11/13/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/13/2026,California,Siskiyou,Mallard,EA H5
+11/27/2026,11/14/2026,California,Riverside,Green-winged teal,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Northern shoveler,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Redhead duck,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/11/2026,California,Sacramento,Northern shoveler,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/16/2026,Mississippi,Sunflower,Blue-winged teal,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,American wigeon,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Gadwall,EA H5
+11/27/2026,11/16/2026,Louisiana,Jefferson Davis,Green-winged teal,EA H5
+11/27/2026,11/09/2026,California,Siskiyou,Mallard,EA H5
+11/27/2026,11/16/2026,Washington,San Juan,Peregrine falcon,EA H5
+11/27/2026,11/16/2026,Washington,San Juan,Peregrine falcon,EA H5
+11/27/2026,11/11/2026,Washington,Snohomish,Red-tailed hawk,EA H5
+11/27/2026,11/13/2026,Washington,Walla Walla,Red-tailed hawk,EA H5
+11/27/2026,11/14/2026,North Carolina,Hyde,Northern pintail,EA H5
+11/27/2026,11/16/2026,Mississippi,Sunflower,Blue-winged teal,EA H5
+11/27/2026,11/14/2026,Louisiana,Jefferson,Black-bellied whistling duck,EA H5N1
+11/27/2026,11/16/2026,Mississippi,Sunflower,Blue-winged teal,EA H5
+11/27/2026,11/16/2026,Louisiana,Jefferson Davis,Blue-winged teal,EA H5
+11/27/2026,11/16/2026,Louisiana,Jefferson Davis,Blue-winged teal,EA H5
+11/27/2026,11/14/2026,Louisiana,Jefferson Davis,Green-winged teal,EA H5N1
+11/27/2026,11/14/2026,Louisiana,Jefferson Davis,Green-winged teal,EA H5N1
+11/27/2026,11/14/2026,Louisiana,Jefferson Davis,Green-winged teal,EA H5
+11/27/2026,11/16/2026,Washington,Whatcom,Cooper's hawk,EA H5
+11/27/2026,11/14/2026,Louisiana,Jefferson,Black-bellied whistling duck,EA H5N1
+11/27/2026,11/09/2026,California,Siskiyou,Green-winged teal,EA H5
+11/27/2026,11/10/2026,California,Modoc,Turkey vulture,EA H5
+11/27/2026,11/16/2026,Washington,Snohomish,Mallard,EA H5
+11/27/2026,11/16/2026,Washington,Snohomish,Mallard,EA H5
+11/27/2026,11/16/2026,Washington,Snohomish,American wigeon,EA H5
+11/27/2026,11/16/2026,Washington,Snohomish,American wigeon,EA H5
+11/27/2026,11/16/2026,Kansas,Barton,Gadwall,EA H5
+11/24/2026,11/16/2026,Iowa,Johnson,Green-winged teal,EA H5
 11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
 11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
+11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
+11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
+11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
+11/24/2026,11/14/2026,Illinois,Fayette,American wigeon,EA H5
+11/24/2026,11/14/2026,Illinois,Fayette,Gadwall,EA H5
 11/24/2026,11/14/2026,Wisconsin,Oconto,Lesser scaup,EA H5
 11/24/2026,11/14/2026,Wisconsin,Oconto,Lesser scaup,EA H5
 11/24/2026,11/14/2026,Wisconsin,Oconto,Lesser scaup,EA H5
 11/24/2026,11/14/2026,Wisconsin,Vernon,Gadwall,EA H5
-11/24/2026,11/13/2026,Wisconsin,Oconto,Lesser scaup,EA H5
-11/24/2026,10/31/2026,Illinois,Fulton,Northern pintail,EA H5
-11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
-11/24/2026,11/07/2026,North Dakota,Burleigh,Gadwall,EA H5
-11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
-11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
-11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
-11/24/2026,11/09/2026,North Dakota,Stutsman,American wigeon,EA H5
 11/24/2026,11/14/2026,Kansas,Neosho,Gadwall,EA H5
 11/24/2026,11/14/2026,Kansas,Neosho,American wigeon,EA H5
 11/24/2026,11/14/2026,Kansas,Neosho,Canvasback,EA H5
 11/24/2026,11/14/2026,Kansas,Neosho,Green-winged teal,EA H5
 11/24/2026,11/14/2026,Kansas,Neosho,Green-winged teal,EA H5
 11/24/2026,11/14/2026,Oklahoma,Kiowa,Ring-necked duck,EA H5
-11/24/2026,11/07/2026,North Dakota,Burleigh,Gadwall,EA H5
-11/24/2026,11/14/2026,Illinois,Fayette,American wigeon,EA H5
-11/24/2026,11/16/2026,Iowa,Johnson,Green-winged teal,EA H5
 11/24/2026,11/13/2026,Michigan,St. Clair,Mallard,EA H5
 11/24/2026,11/13/2026,Michigan,St. Clair,Mallard,EA H5
 11/24/2026,11/13/2026,Michigan,St. Clair,Ring-necked duck,EA H5
-11/24/2026,11/15/2026,Wisconsin,Oconto,Greater scaup,EA H5
+11/24/2026,11/13/2026,Michigan,St. Clair,Northern pintail,EA H5
 11/24/2026,11/13/2026,Michigan,St. Clair,American black duck,EA H5
-11/24/2026,11/14/2026,Illinois,Fayette,Gadwall,EA H5
-11/24/2026,11/07/2026,Pennsylvania,Lebanon,Green-winged teal,EA H5
+11/24/2026,11/13/2026,Wisconsin,Oconto,Lesser scaup,EA H5
 11/24/2026,11/12/2026,Washington,Clark,American wigeon,EA H5
-11/24/2026,11/08/2026,Montana,Teton,Green-winged teal,EA H5
-11/24/2026,11/08/2026,Montana,Teton,American wigeon,EA H5
 11/24/2026,11/09/2026,Montana,Big Horn,Mallard,EA H5
 11/24/2026,11/09/2026,Montana,Big Horn,Green-winged teal,EA H5
 11/24/2026,11/09/2026,Montana,Big Horn,American wigeon,EA H5
+11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
+11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
+11/24/2026,11/09/2026,North Dakota,LaMoure,Green-winged teal,EA H5
+11/24/2026,11/09/2026,North Dakota,Stutsman,American wigeon,EA H5
+11/24/2026,11/08/2026,Montana,Teton,Green-winged teal,EA H5
+11/24/2026,11/08/2026,Montana,Teton,American wigeon,EA H5
+11/24/2026,11/07/2026,Pennsylvania,Lebanon,Green-winged teal,EA H5
+11/24/2026,11/07/2026,North Dakota,Burleigh,Gadwall,EA H5
+11/24/2026,11/07/2026,North Dakota,Burleigh,Gadwall,EA H5
+11/24/2026,10/31/2026,Illinois,Fulton,Northern pintail,EA H5
 11/24/2026,10/27/2026,Oregon,Washington,Cackling goose,EA H5
-11/24/2026,11/13/2026,Michigan,St. Clair,Northern pintail,EA H5
+11/24/2026,10/17/2026,Montana,Teton,American wigeon,EA H5
 11/19/2026,11/11/2026,Washington,King,Red-tailed hawk,EA H5
 11/19/2026,11/10/2026,Texas,Nueces,Goose (unidentified),EA H5
 11/19/2026,11/09/2026,Idaho,Bonneville,Great horned owl,EA H5
 11/19/2026,11/06/2026,Washington,Grant,American wigeon,EA H5
 11/19/2026,11/06/2026,Washington,Grant,Gadwall,EA H5
 11/19/2026,11/02/2026,Wyoming,Laramie,Great horned owl,EA H5
-11/18/2026,10/31/2026,Illinois,Cass,Green-winged teal,EA H5
 11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
+11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
+11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
+11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
+11/18/2026,11/11/2026,Michigan,Bay,Mallard,EA H5
+11/18/2026,11/11/2026,Michigan,Bay,Ring-necked duck,EA H5
+11/18/2026,11/10/2026,Missouri,Saline,Green-winged teal,EA H5
+11/18/2026,11/10/2026,Missouri,Saline,Northern pintail,EA H5
 11/18/2026,11/10/2026,Missouri,Saline,Green-winged teal,EA H5
 11/18/2026,11/10/2026,Missouri,Saline,Mallard,EA H5
 11/18/2026,11/10/2026,Missouri,Saline,Green-winged teal,EA H5
-11/18/2026,11/07/2026,North Carolina,Hyde,Green-winged teal,EA H5
-11/18/2026,11/07/2026,North Carolina,Hyde,Northern shoveler,EA H5
-11/18/2026,11/05/2026,Idaho,Nez Perce,Peregrine falcon,EA H5
-11/18/2026,11/09/2026,Washington,King,Cackling goose,EA H5
-11/18/2026,11/10/2026,Missouri,Saline,Green-winged teal,EA H5
-11/18/2026,11/05/2026,Missouri,Greene,Red-tailed hawk,EA H5
+11/18/2026,11/09/2026,Indiana,Marion,Goose (unidentified),EA H5
+11/18/2026,11/09/2026,Missouri,Pike,Ring-necked duck,EA H5
+11/18/2026,11/09/2026,Missouri,Pike,Green-winged teal,EA H5
 11/18/2026,11/09/2026,Missouri,Pike,Redhead duck,EA H5
-11/18/2026,10/31/2026,Illinois,Fulton,Mallard,EA H5
-11/18/2026,11/01/2026,Illinois,Cass,Wood duck,EA H5
-11/18/2026,11/01/2026,Illinois,Cass,Wood duck,EA H5
+11/18/2026,11/09/2026,Washington,King,Cackling goose,EA H5
+11/18/2026,11/09/2026,Washington,Clallam,Hooded merganser,EA H5
 11/18/2026,11/09/2026,Illinois,Putnam,Northern shoveler,EA H5
 11/18/2026,11/09/2026,Illinois,Putnam,Green-winged teal,EA H5
 11/18/2026,11/09/2026,Illinois,Putnam,Green-winged teal,EA H5
 11/18/2026,11/09/2026,Illinois,Putnam,Green-winged teal,EA H5
 11/18/2026,11/09/2026,Illinois,Putnam,Green-winged teal,EA H5
-11/18/2026,11/09/2026,Washington,Clallam,Hooded merganser,EA H5
+11/18/2026,11/09/2026,Illinois,Putnam,Northern shoveler,EA H5
+11/18/2026,11/07/2026,Utah,Box Elder,American wigeon,EA H5
+11/18/2026,11/07/2026,North Carolina,Hyde,Green-winged teal,EA H5
+11/18/2026,11/07/2026,North Carolina,Hyde,Northern shoveler,EA H5
+11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/05/2026,Idaho,Nez Perce,Peregrine falcon,EA H5
+11/18/2026,11/05/2026,Missouri,Greene,Red-tailed hawk,EA H5
+11/18/2026,11/03/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/03/2026,Delaware,Kent,Green-winged teal,EA H5
 11/18/2026,11/03/2026,Delaware,Kent,Green-winged teal,EA H5
 11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
 11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
 11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
 11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
+11/18/2026,11/02/2026,Indiana,Marion,Pelican (unidentified),EA H5
+11/18/2026,11/01/2026,Illinois,Cass,Wood duck,EA H5
+11/18/2026,11/01/2026,Illinois,Cass,Wood duck,EA H5
+11/18/2026,10/31/2026,Illinois,Cass,Green-winged teal,EA H5
+11/18/2026,10/31/2026,Illinois,Fulton,Mallard,EA H5
 11/18/2026,10/28/2026,California,Butte,Ring-necked duck,EA H5
 11/18/2026,10/28/2026,California,Butte,Mallard,EA H5
 11/18/2026,10/28/2026,California,Butte,Northern shoveler,EA H5
 11/18/2026,10/28/2026,California,Butte,Green-winged teal,EA H5
 11/18/2026,10/28/2026,California,Butte,American wigeon,EA H5
-11/18/2026,11/10/2026,Missouri,Saline,Northern pintail,EA H5
-11/18/2026,11/03/2026,Delaware,Kent,Green-winged teal,EA H5
-11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
-11/18/2026,11/03/2026,Delaware,Kent,Green-winged teal,EA H5
-11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
-11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
-11/18/2026,11/05/2026,Delaware,Kent,Green-winged teal,EA H5
-11/18/2026,11/02/2026,Indiana,Marion,Pelican (unidentified),EA H5
 11/18/2026,10/28/2026,Indiana,Kosciusko,Mute swan,EA H5
-11/18/2026,11/09/2026,Indiana,Marion,Goose (unidentified),EA H5
-11/18/2026,11/09/2026,Missouri,Pike,Ring-necked duck,EA H5
-11/18/2026,11/09/2026,Missouri,Pike,Green-winged teal,EA H5
-11/18/2026,11/07/2026,Utah,Box Elder,American wigeon,EA H5
-11/18/2026,11/09/2026,Illinois,Putnam,Northern shoveler,EA H5
-11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
-11/18/2026,11/11/2026,Michigan,Bay,Green-winged teal,EA H5
-11/18/2026,11/11/2026,Michigan,Bay,Mallard,EA H5
-11/18/2026,11/11/2026,Michigan,Bay,Ring-necked duck,EA H5
 11/18/2026,05/20/2026,Illinois,Madison,Bald eagle,EA H5
-11/18/2026,11/02/2026,Delaware,Kent,Green-winged teal,EA H5
-11/16/2026,11/11/2026,Kentucky,Jefferson,White stork,EA H5
 11/16/2026,11/09/2026,Michigan,Bay,Mallard,EA H5
 11/16/2026,11/09/2026,Michigan,Bay,Northern pintail,EA H5
 11/16/2026,11/08/2026,Indiana,Newton,Mallard,EA H5
@@ -117,17 +246,18 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/16/2026,11/03/2026,Kansas,Barton,Green-winged teal,EA H5
 11/16/2026,11/02/2026,North Dakota,Barnes,American wigeon,EA H5
 11/16/2026,11/02/2026,Kansas,Clay,Ring-necked duck,EA H5
-11/13/2026,11/10/2026,California,Yolo,Falcon (unidentified),EA H5
+11/16/2026,11/11/2026,Kentucky,Jefferson,White stork,EA H5
+11/13/2026,11/10/2026,California,Yolo,Falcon (unidentified),EA/AM H5N1
 11/13/2026,11/05/2026,Arizona,Maricopa,Bald eagle,EA H5
-11/13/2026,11/05/2026,Michigan,Genesee,Great horned owl,EA H5
+11/13/2026,11/05/2026,Michigan,Genesee,Great horned owl,EA/AM H5N1
 11/13/2026,11/04/2026,Washington,Snohomish,Cackling goose,EA/AM H5N1
-11/13/2026,11/04/2026,Washington,Snohomish,Cackling goose,EA H5
-11/13/2026,11/04/2026,Missouri,Chariton,Blue-winged teal,EA H5
+11/13/2026,11/04/2026,Washington,Snohomish,Cackling goose,EA/AM H5N1
+11/13/2026,11/04/2026,Missouri,Chariton,Blue-winged teal,EA/AM H5N1
 11/13/2026,11/04/2026,Missouri,Chariton,Green-winged teal,EA H5
-11/13/2026,11/03/2026,Colorado,Douglas,Red-tailed hawk,EA H5
+11/13/2026,11/03/2026,Colorado,Douglas,Red-tailed hawk,EA/AM H5N1
 11/13/2026,10/30/2026,Washington,Yakima,Rock pigeon,EA H5
 11/13/2026,10/30/2026,Wisconsin,Douglas,Mallard,EA H5
-11/13/2026,10/30/2026,Wisconsin,Douglas,Redhead duck,EA H5
+11/13/2026,10/30/2026,Wisconsin,Douglas,Redhead duck,EA/AM H5N1
 11/13/2026,10/29/2026,Wisconsin,Burnett,Mallard,EA H5
 11/13/2026,10/29/2026,Wisconsin,Burnett,Mallard,EA H5
 11/13/2026,10/28/2026,Washington,Yakima,Rock pigeon,EA H5N1
@@ -937,11 +1067,11 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
+09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA/AM H5N1
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
-09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
-09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
+09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA/AM H5N1
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/24/2026,Idaho,Kootenai,Mallard,EA H5
@@ -963,7 +1093,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/09/2026,08/21/2026,Idaho,Kootenai,Mallard,EA H5
 09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
 09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
-09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
+09/09/2026,08/20/2026,Utah,Weber,Mallard,EA/AM H5N1
 09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
 09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
 09/09/2026,08/20/2026,Utah,Weber,Mallard,EA H5
@@ -986,18 +1116,18 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA/AM H5N1
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA/AM H5N1
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5 mixed
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5 mixed
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA/AM H5N1 mixed
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5 mixed
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
+09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5 mixed
 09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/31/2026,Iowa,Butler,Mallard,EA H5
-09/04/2026,08/27/2026,New York,Monroe,Wood duck,EA H5
+09/04/2026,08/27/2026,New York,Monroe,Wood duck,EA H5 mixed
 09/03/2026,04/26/2026,Arizona,Unknown,Golden eagle,EA H5
 09/02/2026,08/25/2026,North Dakota,Williams,Black vulture,EA/AM H5N1
 09/02/2026,08/25/2026,North Dakota,Williams,Black vulture,EA/AM H5N1
@@ -1997,8 +2127,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA/AM H5N1
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA H5
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA H5
-02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA/AM H5N1
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA H5
+02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA/AM H5N1
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA H5
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA H5
 02/17/2026,02/03/2026,New Hampshire,Strafford,Mallard,EA/AM H5N1
@@ -2026,8 +2156,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/17/2026,02/04/2026,California,San Luis Obispo,Turkey vulture,EA H5N1
 02/17/2026,02/04/2026,California,San Luis Obispo,American white pelican,EA H5
 02/17/2026,02/04/2026,California,Los Angeles,Turkey vulture,EA H5N1
-02/17/2026,02/04/2026,Pennsylvania,Bucks,Great blue heron,EA H5
 02/17/2026,Unknown,Pennsylvania,Philadelphia,Snow goose,EA/AM H5N1
+02/17/2026,02/04/2026,Pennsylvania,Bucks,Great blue heron,EA H5
 02/17/2026,02/04/2026,Pennsylvania,Philadelphia,Cooper's hawk,EA H5
 02/17/2026,01/30/2026,Pennsylvania,Jefferson,Eastern screech owl,EA/AM H5N1
 02/17/2026,01/22/2026,Pennsylvania,Washington,Canada goose,EA/AM H5N1
