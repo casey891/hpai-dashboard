@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "poultry": {
   "since": "2022-02-08",
   "latest": "2026-12-03",
@@ -91,9 +91,5 @@
  "mammals": {
   "latest": "2026-11-12",
   "detections": 832
- },
- "egg_price": {
-  "date": "2026-12-07",
-  "dollars_per_dozen": 1.08
  }
 }
