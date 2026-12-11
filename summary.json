@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "poultry": {
   "since": "2022-02-08",
   "latest": "2026-12-08",
@@ -88,16 +88,16 @@
  },
  "wild_birds": {
   "since": "2022-01-12",
-  "latest": "2026-12-02",
-  "detections": 21076,
-  "detections_30d": 272
+  "latest": "2026-12-09",
+  "detections": 21213,
+  "detections_30d": 404
  },
  "mammals": {
-  "latest": "2026-11-12",
-  "detections": 832
+  "latest": "2026-11-24",
+  "detections": 835
  },
  "egg_price": {
-  "date": "2026-12-10",
-  "dollars_per_dozen": 1.04
+  "date": "2026-06-17",
+  "dollars_per_dozen": 0.24
  }
 }
