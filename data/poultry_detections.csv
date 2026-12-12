@@ -1,4 +1,6 @@
 Date,State,County,Operation Type,Birds Impacted
+12/11/2026,Pennsylvania,Lebanon,WOAH Poultry,39800
+12/10/2026,Kansas,Wilson,WOAH Non-Poultry,30
 12/08/2026,Louisiana,Calcasieu,WOAH Non-Poultry,30
 12/08/2026,South Dakota,Edmunds,Commercial Turkey Meat Bird,36900
 12/08/2026,South Dakota,Mcpherson,Commercial Turkey Meat Bird,46400
@@ -18,7 +20,7 @@ Date,State,County,Operation Type,Birds Impacted
 11/20/2026,Oregon,Clatsop,WOAH Non-Poultry,40
 11/20/2026,Texas,Collin,WOAH Non-Poultry,50
 11/20/2026,Washington,Pierce,WOAH Non-Poultry,10
-11/19/2026,Oregon,Marion,WOAH Non-Poultry,40
+11/19/2026,Oregon,Marion,WOAH Non-Poultry,20
 11/18/2026,California,Fresno,Commercial Broiler Breeder,88900
 11/18/2026,California,San Francisco,Live Bird Market,0
 11/18/2026,Florida,Okeechobee,Commercial Table Egg Layer,1825500
