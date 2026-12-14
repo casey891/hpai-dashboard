@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "poultry": {
   "since": "2022-02-08",
   "latest": "2026-12-11",
@@ -83,7 +83,7 @@
   "latest": "2026-12-03",
   "herds": 1239,
   "herds_year": 149,
-  "herds_30d": 4,
+  "herds_30d": 3,
   "states": 22,
   "states_30d": [
    "Oklahoma",
@@ -100,9 +100,5 @@
  "mammals": {
   "latest": "2026-11-24",
   "detections": 835
- },
- "egg_price": {
-  "date": "2026-12-11",
-  "dollars_per_dozen": 1.02
  }
 }
