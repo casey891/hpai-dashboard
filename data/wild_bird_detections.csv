@@ -10,8 +10,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/09/2026,11/28/2026,California,Kern,Mallard,EA H5
 12/09/2026,11/23/2026,Alabama,Mobile,Canada goose,EA H5
 12/09/2026,11/23/2026,Michigan,Burnett,Mallard,EA H5
-12/09/2026,11/23/2026,Michigan,Burnett,Mallard,EA H5
-12/09/2026,11/23/2026,Michigan,Burnett,Mallard,EA H5
+12/09/2026,11/23/2026,Wisconsin,Burnett,Mallard,EA H5
+12/09/2026,11/23/2026,Wisconsin,Burnett,Mallard,EA H5
 12/09/2026,11/21/2026,Florida,Palm Beach,Lesser scaup,EA H5
 12/09/2026,11/21/2026,Florida,Palm Beach,Ring-necked duck,EA H5
 12/09/2026,11/21/2026,Florida,Palm Beach,Ring-necked duck,EA H5
@@ -667,7 +667,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA/AM H5N1
 10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA H5
 10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA H5
-10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA H5
+10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA/AM H5N1 mixed
 10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA H5
 10/22/2026,10/10/2026,Kansas,McPherson,Blue-winged teal,EA/AM H5N1
 10/22/2026,10/10/2026,Kansas,McPherson,Gadwall,EA H5
@@ -2293,8 +2293,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/17/2026,02/04/2026,California,San Luis Obispo,Turkey vulture,EA H5N1
 02/17/2026,02/04/2026,California,San Luis Obispo,American white pelican,EA H5
 02/17/2026,02/04/2026,California,Los Angeles,Turkey vulture,EA H5N1
-02/17/2026,02/04/2026,Pennsylvania,Bucks,Great blue heron,EA H5
 02/17/2026,Unknown,Pennsylvania,Philadelphia,Snow goose,EA/AM H5N1
+02/17/2026,02/04/2026,Pennsylvania,Bucks,Great blue heron,EA H5
 02/17/2026,02/04/2026,Pennsylvania,Philadelphia,Cooper's hawk,EA H5
 02/17/2026,01/30/2026,Pennsylvania,Jefferson,Eastern screech owl,EA/AM H5N1
 02/17/2026,01/22/2026,Pennsylvania,Washington,Canada goose,EA/AM H5N1
@@ -2986,8 +2986,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/16/2026,01/06/2026,Maryland,Dorchester,Wood duck,EA H5
 01/16/2026,12/05/2025,Michigan,Ottawa,Mallard,EA H5
 01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
-01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
 01/13/2026,12/13/2025,Texas,Orange,Lesser scaup,EA H5
+01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
 01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
 01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
 01/13/2026,12/13/2025,Texas,Orange,Gadwall,EA H5
@@ -3013,7 +3013,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/13/2026,12/13/2025,Texas,Orange,Green-winged teal,EA/AM H5N1
 01/13/2026,01/05/2026,New York,Cayuga,Red-tailed hawk,EA/AM H5N1
 01/13/2026,01/02/2026,South Carolina,Charleston,Green-winged teal,EA H5 mixed
-01/13/2026,01/05/2026,Alabama,Lee,Black vulture,EA H5
+01/13/2026,01/05/2026,Alabama,Lee,Black vulture,EA/AM H5N1
 01/13/2026,12/31/2025,Nevada,Churchill,Snow goose,EA/AM H5N1
 01/13/2026,01/07/2026,Colorado,Arapahoe,Cackling goose,EA/AM H5N1
 01/13/2026,01/07/2026,Colorado,Weld,Great horned owl,EA/AM H5N1
@@ -3147,7 +3147,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/08/2026,12/24/2025,Nebraska,Douglas,Trumpeter swan,EA/AM H5N1
 01/08/2026,12/30/2025,Nebraska,Douglas,Canada goose,EA/AM H5N1
 01/08/2026,12/31/2025,Nebraska,Douglas,Canada goose,EA/AM H5N1
-01/08/2026,12/25/2025,California,San Diego,Canada goose,EA H5
+01/08/2026,12/25/2025,California,San Diego,Canada goose,EA/AM H5N1
 01/08/2026,01/05/2026,Iowa,Buena Vista,American crow,EA/AM H5N1
 01/08/2026,12/05/2025,Tennessee,Lauderdale,Snow goose,EA/AM H5N1
 01/08/2026,12/27/2025,Oregon,Umatilla,Red-tailed hawk,EA/AM H5N1
@@ -3174,7 +3174,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/07/2026,12/18/2025,Utah,Davis,Gull (unidentified),EA/AM H5N1
 01/07/2026,12/18/2025,Utah,Davis,Gull (unidentified),EA/AM H5N1
 01/07/2026,12/17/2025,Utah,Salt Lake,Great horned owl,EA H5
-01/07/2026,12/26/2025,Florida,Broward,Cooper's hawk,EA H5
+01/07/2026,12/26/2025,Florida,Broward,Cooper's hawk,EA/AM H5N1
 01/07/2026,12/28/2025,Florida,Hernando,Bald eagle,EA/AM H5N1
 01/06/2026,12/29/2025,Colorado,Larimer,Great horned owl,EA/AM H5N1
 01/06/2026,12/29/2025,Colorado,Larimer,Great horned owl,EA/AM H5N1
@@ -3243,7 +3243,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/05/2026,12/17/2025,California,San Diego,Canada goose,EA/AM H5N1
 01/05/2026,12/17/2025,California,San Diego,Canada goose,EA/AM H5N1
 01/05/2026,12/17/2025,California,San Diego,Canada goose,EA/AM H5N1
-01/05/2026,12/26/2025,California,Yolo,Red-tailed hawk,EA H5
+01/05/2026,12/26/2025,California,Yolo,Red-tailed hawk,EA/AM H5N1
 01/05/2026,12/17/2025,California,Monterey,Red-tailed hawk,EA H5N1
 01/05/2026,12/17/2025,California,Monterey,Great horned owl,EA/AM H5N1
 01/05/2026,12/17/2025,California,Monterey,Great horned owl,EA H5N1
@@ -3269,11 +3269,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/05/2026,12/24/2025,Colorado,Weld,Goose (unidentified),EA/AM H5N1
 01/05/2026,12/23/2025,Colorado,Denver,Canada goose,EA/AM H5N1
 01/05/2026,12/19/2025,Nevada,Elko,Goose (unidentified),EA/AM H5N1
-01/05/2026,12/19/2025,Nevada,Elko,Goose (unidentified),EA H5
 01/05/2026,12/19/2025,Nevada,Elko,Trumpeter swan,EA/AM H5N1
-01/05/2026,12/19/2025,Nevada,Elko,Ross's goose,EA H5
 01/05/2026,12/19/2025,Nevada,Elko,Greater white-fronted goose,EA/AM H5N1
-01/05/2026,12/19/2025,Nevada,Elko,Common goldeneye,EA H5
 01/05/2026,12/18/2025,Washington,Jefferson,Wood duck,EA/AM H5N1
 01/05/2026,12/29/2025,Iowa,Dickinson,Canada goose,EA/AM H5N1
 01/05/2026,12/29/2025,Iowa,Story,American crow,EA H5
@@ -3392,38 +3389,38 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/30/2025,12/18/2025,New York,Schuyler,Canada goose,EA/AM H5N1
 12/30/2025,12/18/2025,New York,Tompkins,Cooper's hawk,EA H5
 12/30/2025,12/05/2025,Washington,Thurston,American barn owl,EA/AM H5N1
-12/30/2025,11/06/2025,Washington,Whatcom,Bald eagle,EA H5
+12/30/2025,11/06/2025,Washington,Whatcom,Bald eagle,EA/AM H5N1
 12/30/2025,11/06/2025,Washington,Whatcom,Snow goose,EA/AM H5N1
 12/30/2025,11/25/2025,Washington,Whatcom,Great horned owl,EA/AM H5N1
 12/30/2025,11/07/2025,Washington,Whatcom,Canada goose,EA/AM H5N1
 12/30/2025,12/06/2025,Washington,Whatcom,Red-tailed hawk,EA/AM H5N1
-12/30/2025,12/19/2025,Florida,Orange,Great horned owl,EA H5
+12/30/2025,12/19/2025,Florida,Orange,Great horned owl,EA/AM H5N1
 12/30/2025,11/19/2025,Virginia,Virginia Beach,Peregrine falcon,EA/AM H5N1
 12/30/2025,12/11/2025,Virginia,Virginia Beach,Canada goose,EA/AM H5N1
 12/30/2025,12/11/2025,Virginia,Virginia Beach,Canada goose,EA/AM H5N1
 12/30/2025,12/09/2025,Virginia,Hanover,Black vulture,EA/AM H5N1
 12/30/2025,12/06/2025,Kansas,Smith,Ross's goose,EA/AM H5N1
-12/30/2025,12/12/2025,North Carolina,Halifax,Wood duck,EA H5
+12/30/2025,12/12/2025,North Carolina,Halifax,Wood duck,EA/AM H5N1
 12/30/2025,12/12/2025,North Carolina,Halifax,Hooded merganser,EA/AM H5N1
 12/30/2025,12/12/2025,Louisiana,Jefferson Davis,Snow goose,EA/AM H5N1
 12/30/2025,12/12/2025,Louisiana,Jefferson Davis,Snow goose,EA/AM H5N1
-12/30/2025,09/16/2025,Minnesota,Roseau,Mallard,EA H5
+12/30/2025,09/16/2025,Minnesota,Roseau,Mallard,EA/AM H5N1
 12/30/2025,12/10/2025,Georgia,Gwinnett,Black vulture,EA/AM H5N1
 12/30/2025,12/04/2025,Kentucky,Green,Snow goose,EA/AM H5N1
 12/30/2025,12/15/2025,Kentucky,Mercer,Snow goose,EA/AM H5N1
-12/30/2025,12/16/2025,Louisiana,Evangeline,Snow goose,EA H5
+12/30/2025,12/16/2025,Louisiana,Evangeline,Snow goose,EA/AM H5N1
 12/30/2025,12/16/2025,Kansas,Jackson,Snow goose,EA/AM H5N1
 12/30/2025,Unknown,Georgia,Muscogee,Black vulture,EA H5
 12/30/2025,Unknown,Georgia,Muscogee,Black vulture,EA H5
 12/30/2025,Unknown,Georgia,Muscogee,Black vulture,EA H5
-12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA H5
-12/30/2025,12/16/2025,Kansas,Atchison,Canada goose,EA H5
-12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA H5
-12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA H5
-12/30/2025,12/16/2025,Kansas,Thomas,Great horned owl,EA H5
-12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA H5
-12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA H5
-12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA H5
+12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA/AM H5N1
+12/30/2025,12/16/2025,Kansas,Atchison,Canada goose,EA/AM H5N1
+12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA/AM H5N1
+12/30/2025,12/16/2025,Kansas,Atchison,Snow goose,EA/AM H5N1
+12/30/2025,12/16/2025,Kansas,Thomas,Great horned owl,EA/AM H5N1
+12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA/AM H5N1
+12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA/AM H5N1
+12/30/2025,12/09/2025,Kentucky,Henderson,Snow goose,EA/AM H5N1
 12/30/2025,09/28/2025,Alaska,Aleutians East,Northern pintail,EA H5N1
 12/30/2025,09/28/2025,Alaska,Aleutians East,Northern pintail,EA H5N1
 12/30/2025,09/28/2025,Alaska,Aleutians East,Mallard,EA H5N1
@@ -3463,7 +3460,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/29/2025,12/15/2025,New Jersey,Sussex,Snow goose,EA/AM H5N1
 12/23/2025,12/15/2025,Iowa,Story,Canada goose,EA/AM H5N5
 12/23/2025,12/10/2025,Montana,Yellowstone,Canada goose,EA H5
-12/23/2025,12/10/2025,Montana,Yellowstone,Canada goose,EA H5
+12/23/2025,12/10/2025,Montana,Yellowstone,Canada goose,EA/AM H5N1
 12/23/2025,12/05/2025,Montana,Cascade,Canada goose,EA H5
 12/23/2025,12/12/2025,Nebraska,Scotts Bluff,Canada goose,EA/AM H5N1
 12/23/2025,12/12/2025,Nebraska,Scotts Bluff,Canada goose,EA H5
@@ -3575,7 +3572,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/19/2025,12/04/2025,Georgia,Bulloch,Canada goose,EA/AM H5N1
 12/19/2025,12/15/2025,Colorado,Weld,Red-tailed hawk,EA/AM H5N1
 12/19/2025,12/13/2025,Colorado,Morgan,Red-tailed hawk,EA/AM H5N1
-12/19/2025,12/13/2025,Colorado,Larimer,Great horned owl,EA H5
+12/19/2025,12/13/2025,Colorado,Larimer,Great horned owl,EA/AM H5N5
 12/19/2025,12/13/2025,Michigan,Unknown,Duck (unidentified),EA/AM H5N1
 12/19/2025,12/09/2025,Missouri,Dunklin,Gadwall,EA H5
 12/19/2025,12/09/2025,Missouri,Dunklin,Northern shoveler,EA H5
@@ -3640,8 +3637,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/18/2025,12/08/2025,New York,Schuyler,Mallard,EA H5 mixed
 12/18/2025,12/08/2025,New York,Schuyler,Mallard,EA/AM H5N1
 12/17/2025,12/08/2025,Montana,Glacier,American barn owl,EA/AM H5N1
-12/17/2025,11/21/2025,Georgia,Jackson,Black vulture,EA H5
-12/17/2025,11/21/2025,Georgia,Jackson,Black vulture,EA H5
+12/17/2025,11/21/2025,Georgia,Jackson,Black vulture,EA/AM H5N1
+12/17/2025,11/21/2025,Georgia,Jackson,Black vulture,EA/AM H5N1
 12/17/2025,11/26/2025,California,Napa,Great horned owl,EA H5
 12/17/2025,12/08/2025,Wyoming,Goshen,Canada goose,EA/AM H5N1
 12/17/2025,12/08/2025,Wyoming,Goshen,Canada goose,EA/AM H5N1
@@ -3823,7 +3820,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/15/2025,11/07/2025,Georgia,Polk,Black vulture,EA/AM H5N1
 12/15/2025,11/21/2025,Georgia,Fayette,Black vulture,EA/AM H5N1
 12/15/2025,11/29/2025,Georgia,Bulloch,Canada goose,EA/AM H5N1
-12/15/2025,11/29/2025,Georgia,Bulloch,Canada goose,EA H5
+12/15/2025,11/29/2025,Georgia,Bulloch,Canada goose,EA/AM H5N1
 12/15/2025,11/29/2025,Georgia,Bulloch,Canada goose,EA/AM H5N1
 12/15/2025,11/22/2025,Louisiana,Sabine,Black vulture,EA/AM H5N1
 12/15/2025,11/22/2025,Louisiana,Sabine,Black vulture,EA/AM H5N1
@@ -3904,7 +3901,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/12/2025,12/03/2025,Montana,Carbon,Canada goose,EA/AM H5N1
 12/12/2025,12/03/2025,Montana,Carbon,Canada goose,EA/AM H5N1
 12/12/2025,12/03/2025,Minnesota,Ramsey,Trumpeter swan,EA/AM H5N1
-12/12/2025,12/03/2025,Colorado,El Paso,Cackling goose,EA H5
+12/12/2025,12/03/2025,Colorado,El Paso,Cackling goose,EA/AM H5N1
 12/12/2025,12/03/2025,Florida,Broward,Red-tailed hawk,EA H5
 12/11/2025,10/24/2025,North Dakota,Burleigh,Northern shoveler,EA H5
 12/11/2025,10/24/2025,North Dakota,Burleigh,Northern pintail,EA H5
@@ -3921,15 +3918,15 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/10/2025,11/29/2025,Washington,Grant,Mallard,EA H5
 12/10/2025,11/29/2025,Washington,Grant,Mallard,EA H5
 12/10/2025,11/29/2025,Washington,Grant,Mallard,EA H5
-12/10/2025,12/04/2025,Arkansas,Washington,Snow goose,EA H5
-12/10/2025,12/04/2025,Arkansas,Washington,Snow goose,EA H5
+12/10/2025,12/04/2025,Arkansas,Washington,Snow goose,EA/AM H5N1
+12/10/2025,12/04/2025,Arkansas,Washington,Snow goose,EA/AM H5N1
 12/09/2025,11/13/2025,Minnesota,Cass,Bald eagle,EA H5
 12/09/2025,11/19/2025,California,San Diego,Canada goose,EA H5
-12/09/2025,11/25/2025,Alaska,Matanuska-Susitna,Great horned owl,EA H5
-12/09/2025,11/25/2025,Montana,Roosevelt,Canada goose,EA H5
+12/09/2025,11/25/2025,Alaska,Matanuska-Susitna,Great horned owl,EA H5N1
+12/09/2025,11/25/2025,Montana,Roosevelt,Canada goose,EA/AM H5N1
 12/09/2025,11/25/2025,Arkansas,Mississippi,Gadwall,EA/AM H5N1
-12/09/2025,11/28/2025,Washington,San Juan,Cackling goose,EA H5
-12/09/2025,12/01/2025,Montana,Gallatin,Snow goose,EA H5
+12/09/2025,11/28/2025,Washington,San Juan,Cackling goose,EA/AM H5N1
+12/09/2025,12/01/2025,Montana,Gallatin,Snow goose,EA/AM H5N1
 12/09/2025,12/01/2025,Texas,Lubbock,Goose (unidentified),EA/AM H5N1
 12/09/2025,12/01/2025,Texas,Lubbock,Goose (unidentified),EA/AM H5N1
 12/09/2025,12/01/2025,Texas,Lubbock,Goose (unidentified),EA/AM H5N1
@@ -3942,8 +3939,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/09/2025,11/05/2025,Michigan,Unknown,Turkey vulture,EA/AM H5N1
 12/09/2025,11/05/2025,Michigan,Unknown,Turkey vulture,EA/AM H5N1
 12/08/2025,10/25/2025,Indiana,Elkhart,Canada goose,EA/AM H5N1
-12/08/2025,11/06/2025,Tennessee,Shelby,Canada goose,EA H5
-12/08/2025,11/13/2025,Washington,Pacific,Bufflehead,EA H5
+12/08/2025,11/06/2025,Tennessee,Shelby,Canada goose,EA/AM H5N1
+12/08/2025,11/13/2025,Washington,Pacific,Bufflehead,EA/AM H5N1
 12/08/2025,11/21/2025,Wisconsin,Burnett,Mallard,EA H5
 12/08/2025,11/21/2025,Wisconsin,Burnett,Ring-necked duck,EA/AM H5N1
 12/08/2025,11/21/2025,Wisconsin,Burnett,Ring-necked duck,EA/AM H5N1
@@ -4017,7 +4014,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/08/2025,11/22/2025,Georgia,McIntosh,Green-winged teal,EA/AM H5N1
 12/08/2025,11/22/2025,Louisiana,Richland,Green-winged teal,EA H5
 12/08/2025,11/23/2025,Washington,Walla Walla,Mallard,EA H5
-12/08/2025,11/24/2025,Indiana,Tippecanoe,Canada goose,EA H5
+12/08/2025,11/24/2025,Indiana,Tippecanoe,Canada goose,EA/AM H5N1
 12/08/2025,11/24/2025,South Dakota,Campbell,Snow goose,EA/AM H5N1
 12/08/2025,11/24/2025,Kansas,Barton,Green-winged teal,EA H5
 12/08/2025,11/24/2025,Kansas,Barton,Green-winged teal,EA H5
@@ -4308,7 +4305,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/01/2025,11/10/2025,South Dakota,Day,Gadwall,EA/AM H5N1
 12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5 mixed
 12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
-12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5
 12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 12/01/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N3
@@ -4390,42 +4387,42 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/28/2025,Unknown,Arkansas,Poinsett,Bald eagle,EA H5
 11/28/2025,12/02/2024,Idaho,Boise,Bald eagle,EA H5
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N3 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N1 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA/AM H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
-11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
+11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5 mixed
 11/26/2025,11/14/2025,Alaska,Matanuska-Susitna,Mallard,EA H5N1
 11/26/2025,11/15/2025,Oregon,Umatilla,Red-tailed hawk,EA H5
 11/26/2025,11/15/2025,Oregon,Umatilla,Common raven,EA H5
@@ -4476,7 +4473,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/21/2025,10/23/2025,Virginia,Tazewell,Black vulture,EA/AM H5N1
 11/21/2025,10/23/2025,Virginia,Tazewell,Black vulture,EA/AM H5N1
 11/21/2025,10/23/2025,Virginia,Tazewell,Black vulture,EA/AM H5N1
-11/21/2025,10/24/2025,Louisiana,Jefferson,Canada goose,EA H5
+11/21/2025,10/24/2025,Louisiana,Jefferson,Canada goose,EA/AM H5N1
 11/21/2025,10/27/2025,Kentucky,Grant,Black vulture,EA/AM H5N1
 11/21/2025,10/27/2025,Kentucky,Grant,Black vulture,EA/AM H5N1
 11/21/2025,11/03/2025,Indiana,Hamilton,Canada goose,EA/AM H5N1
@@ -4581,9 +4578,9 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/20/2025,10/16/2025,Michigan,Livingston,Red-breasted merganser,EA/AM H5N1
 11/20/2025,11/05/2025,California,Marin,Great horned owl,EA/AM H5N1
 11/20/2025,11/05/2025,California,Marin,Great horned owl,EA/AM H5N1
-11/20/2025,11/05/2025,California,Sacramento,Greater white-fronted goose,EA/AM H5N1
 11/20/2025,11/05/2025,California,Sacramento,Peregrine falcon,EA/AM H5N1
-11/20/2025,11/05/2025,California,Sacramento,Turkey vulture,EA H5
+11/20/2025,11/05/2025,California,Sacramento,Greater white-fronted goose,EA/AM H5N1
+11/20/2025,11/05/2025,California,Sacramento,Turkey vulture,EA/AM H5N1
 11/20/2025,11/10/2025,Missouri,Boone,Hawk (unidentified),EA H5
 11/20/2025,11/10/2025,Missouri,St. Charles,Goose (unidentified),EA/AM H5N1
 11/20/2025,11/10/2025,Missouri,Boone,Great blue heron,EA H5
@@ -4690,7 +4687,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/14/2025,10/31/2025,Washington,Grant,Northern shoveler,EA/AM H5N1 mixed
 11/14/2025,10/31/2025,Washington,Grant,Mallard,EA H5
 11/13/2025,10/28/2025,Colorado,Eagle,Canada goose,EA/AM H5N1
-11/13/2025,11/05/2025,Indiana,Hendricks,Great horned owl,EA H5
+11/13/2025,11/05/2025,Indiana,Hendricks,Great horned owl,EA/AM H5N1
 11/13/2025,11/05/2025,Indiana,Hancock,Canada goose,EA/AM H5N1
 11/13/2025,11/05/2025,Indiana,Vanderburgh,Canada goose,EA/AM H5N1
 11/13/2025,11/05/2025,Indiana,Vanderburgh,Canada goose,EA/AM H5N1
@@ -4807,12 +4804,12 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/06/2025,10/28/2025,Montana,Ravalli,Great horned owl,EA/AM H5N1
 11/06/2025,10/27/2025,Minnesota,Unknown,Peregrine falcon,EA/AM H5N1
 11/05/2025,10/24/2025,Hawaii,Maui,Northern pintail,EA H5N1
-11/05/2025,10/25/2025,Indiana,Lake,Wood duck,EA H5
+11/05/2025,10/25/2025,Indiana,Lake,Wood duck,EA/AM H5N1
 11/05/2025,10/23/2025,Minnesota,Anoka,Canada goose,EA H5
-11/05/2025,10/23/2025,Wisconsin,Pierce,Canada goose,EA H5
-11/05/2025,10/24/2025,Minnesota,Hennepin,Canada goose,EA H5
-11/05/2025,10/23/2025,Minnesota,Hennepin,Canada goose,EA H5
-11/05/2025,10/26/2025,Minnesota,Hennepin,Canada goose,EA H5
+11/05/2025,10/23/2025,Wisconsin,Pierce,Canada goose,EA/AM H5N1
+11/05/2025,10/24/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
+11/05/2025,10/23/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
+11/05/2025,10/26/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
 11/05/2025,10/26/2025,Colorado,Larimer,Red-tailed hawk,EA/AM H5N1
 11/05/2025,10/30/2025,Pennsylvania,Montgomery,Black swan,EA/AM H5N1
 11/05/2025,10/27/2025,Wyoming,Albany,Duck (unidentified),EA/AM H5N1
@@ -4943,8 +4940,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/31/2025,10/21/2025,Minnesota,Koochiching,Canada goose,EA/AM H5N1
 10/31/2025,10/21/2025,Minnesota,Koochiching,Canada goose,EA H5
 10/31/2025,10/21/2025,Minnesota,Koochiching,Canada goose,EA/AM H5N1
-10/31/2025,10/21/2025,Minnesota,Koochiching,Trumpeter swan,EA H5
-10/31/2025,10/21/2025,Minnesota,Koochiching,Trumpeter swan,EA H5
+10/31/2025,10/21/2025,Minnesota,Koochiching,Trumpeter swan,EA/AM H5N1
+10/31/2025,10/21/2025,Minnesota,Koochiching,Trumpeter swan,EA/AM H5N1
 10/31/2025,10/21/2025,Minnesota,Koochiching,Trumpeter swan,EA/AM H5N1
 10/31/2025,07/09/2025,Ohio,Ottawa,Blue-winged teal,EA/AM H5N1
 10/31/2025,10/24/2025,Georgia,Gordon,Black vulture,EA/AM H5N1
@@ -5024,7 +5021,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/28/2025,10/21/2025,New York,Genesee,Northern pintail,EA H5 mixed
 10/27/2025,10/15/2025,Wyoming,Washakie,Great horned owl,EA/AM H5N1
 10/27/2025,10/20/2025,Wyoming,Campbell,Great horned owl,EA/AM H5N1
-10/27/2025,10/05/2025,Pennsylvania,Westmoreland,Canada goose,EA H5
+10/27/2025,10/05/2025,Pennsylvania,Westmoreland,Canada goose,EA/AM H5N1
 10/27/2025,09/10/2025,Montana,Broadwater,Bald eagle,EA/AM H5N1
 10/27/2025,10/10/2025,Montana,Stillwater,Red-tailed hawk,EA/AM H5N1
 10/27/2025,10/21/2025,Montana,Glacier,Canada goose,EA/AM H5N1
@@ -5096,7 +5093,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/23/2025,10/03/2025,Oregon,Wallowa,Great horned owl,EA/AM H5N1
 10/22/2025,10/16/2025,Minnesota,Becker,Bald eagle,EA/AM H5N1
 10/22/2025,10/15/2025,Wyoming,Sublette,Swan (unidentified),EA/AM H5N1
-10/22/2025,10/15/2025,Indiana,Hendricks,Canada goose,EA H5
+10/22/2025,10/15/2025,Indiana,Hendricks,Canada goose,EA/AM H5N1
 10/22/2025,10/15/2025,Colorado,Weld,Great horned owl,EA/AM H5N1
 10/22/2025,10/14/2025,Wyoming,Laramie,Red-tailed hawk,EA/AM H5N1
 10/22/2025,10/14/2025,Colorado,Weld,Canada goose,EA/AM H5N1 mixed
@@ -5138,7 +5135,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/21/2025,10/08/2025,Utah,Davis,Red-tailed hawk,EA H5
 10/21/2025,10/08/2025,Utah,Weber,Red-tailed hawk,EA/AM H5N1
 10/21/2025,10/08/2025,Delaware,Kent,Peregrine falcon,EA/AM H5N1
-10/21/2025,10/02/2025,Pennsylvania,Crawford,Canada goose,EA H5
+10/21/2025,10/02/2025,Pennsylvania,Crawford,Canada goose,EA/AM H5N1
 10/20/2025,10/15/2025,Missouri,Shelby,Swan (unidentified),EA H5
 10/20/2025,10/11/2025,Michigan,Kent,Canada goose,EA/AM H5N1
 10/20/2025,10/11/2025,Michigan,Kent,Canada goose,EA/AM H5N1
@@ -5261,7 +5258,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/15/2025,09/30/2025,Michigan,Saginaw,Wood duck,EA H5
 10/15/2025,09/30/2025,Michigan,Saginaw,Wood duck,EA/AM H5N1
 10/15/2025,09/30/2025,Michigan,Saginaw,Wood duck,EA H5
-10/14/2025,10/07/2025,Wyoming,Sheridan,Canada goose,EA H5
+10/14/2025,10/07/2025,Wyoming,Sheridan,Canada goose,EA/AM H5N1
 10/14/2025,10/07/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
 10/14/2025,10/07/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
 10/14/2025,10/07/2025,Michigan,Jackson,Bald eagle,EA/AM H5N1
@@ -5279,8 +5276,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/14/2025,10/04/2025,Wisconsin,Jefferson,Mallard,EA H5
 10/14/2025,10/04/2025,Wisconsin,Jefferson,Northern shoveler,EA H5
 10/14/2025,10/04/2025,Wisconsin,Jefferson,Blue-winged teal,EA H5
-10/14/2025,10/03/2025,Wyoming,Johnson,Turkey vulture,EA H5
-10/14/2025,10/03/2025,Wyoming,Johnson,Turkey vulture,EA H5
+10/14/2025,10/03/2025,Wyoming,Johnson,Turkey vulture,EA/AM H5N1
+10/14/2025,10/03/2025,Wyoming,Johnson,Turkey vulture,EA/AM H5N1
 10/14/2025,10/03/2025,Minnesota,Washington,Mallard,EA/AM H5N1
 10/14/2025,10/02/2025,Minnesota,Hennepin,Canada goose,EA/AM H5N1
 10/14/2025,09/30/2025,New York,Westchester,Black vulture,EA/AM H5N1
@@ -5387,7 +5384,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/06/2025,09/22/2025,Louisiana,Cameron,Blue-winged teal,EA/AM H5N1
 10/06/2025,09/29/2025,New York,Rockland,Black vulture,EA/AM H5N1
 10/06/2025,09/23/2025,Colorado,Gunnison,Turkey vulture,EA/AM H5N1
-10/06/2025,09/26/2025,Ohio,Greene,Black vulture,EA H5
+10/06/2025,09/26/2025,Ohio,Greene,Black vulture,EA/AM H5N1
 10/06/2025,09/16/2025,Wyoming,Washakie,Turkey vulture,EA/AM H5N1
 10/06/2025,09/23/2025,Kansas,Riley,Teal (unidentified),EA/AM H5N1
 10/06/2025,09/27/2025,Kansas,McPherson,Blue-winged teal,EA H5
@@ -5859,7 +5856,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/24/2025,09/12/2025,North Dakota,Dickey,Blue-winged teal,EA/AM H5N1
 09/24/2025,09/12/2025,North Dakota,Dickey,Greater yellowlegs,EA H5
 09/24/2025,09/12/2025,North Dakota,Dickey,Savannah sparrow,EA H5
-09/24/2025,09/18/2025,Wisconsin,Sauk,Whooping crane,EA H5
+09/24/2025,09/18/2025,Wisconsin,Sauk,Whooping crane,EA/AM H5N1
 09/24/2025,09/17/2025,Montana,Lewis and Clark,Great horned owl,EA/AM H5N1
 09/24/2025,09/17/2025,New York,Monroe,Wood duck,EA/AM H5N1
 09/24/2025,09/17/2025,New York,Monroe,Wood duck,EA/AM H5N1 mixed
@@ -5951,15 +5948,15 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
 09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
 09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
+09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA/AM H5N1
+09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
+09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA/AM H5N1
+09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA/AM H5N1
+09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA/AM H5N1
 09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
 09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Gadwall,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Green-winged teal,EA H5
-09/16/2025,09/02/2025,Colorado,Saguache,Teal (unidentified),EA H5
+09/16/2025,09/02/2025,Colorado,Saguache,Green-winged teal,EA/AM H5N1
+09/16/2025,09/02/2025,Colorado,Saguache,Teal (unidentified),EA/AM H5N1
 09/16/2025,09/02/2025,Colorado,Saguache,Redhead duck,EA H5
 09/16/2025,09/04/2025,Colorado,Saguache,Green-winged teal,EA H5
 09/16/2025,09/04/2025,Colorado,Saguache,Mallard,EA/AM H5N1
@@ -8425,11 +8422,11 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/24/2025,02/11/2025,New Hampshire,Belknap,Mallard,EA/AM H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
@@ -8439,50 +8436,60 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard/Black duck hybrid,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
 02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard/Black duck hybrid,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
-02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA H5
+02/24/2025,02/06/2025,Maine,Kennebec,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard/Black duck hybrid,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard/Black duck hybrid,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
@@ -8491,29 +8498,19 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
-02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
+02/24/2025,02/07/2025,Maine,York,Mallard,EA/AM H5N1
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
 02/24/2025,02/07/2025,Maine,York,Mallard,EA H5
@@ -8615,7 +8612,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/18/2025,02/06/2025,Nevada,Churchill,American barn owl,EA/AM H5N1
 02/18/2025,02/08/2025,Nevada,Churchill,European starling,EA/AM H5N1
 02/18/2025,02/08/2025,Nevada,Churchill,House sparrow,EA H5
-02/14/2025,01/28/2025,West Virginia,Lewis,Canada goose,EA H5
+02/14/2025,01/28/2025,West Virginia,Lewis,Canada goose,EA/AM H5N1
 02/13/2025,01/24/2025,Alabama,Jackson,Northern shoveler,EA H5
 02/13/2025,02/06/2025,Wisconsin,Wood,Barred owl,EA H5N1
 02/13/2025,02/06/2025,Wisconsin,Wood,American crow,EA H5N1
@@ -8972,10 +8969,10 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/27/2025,01/14/2025,Michigan,Eaton,Bald eagle,EA H5
 01/27/2025,01/15/2025,Michigan,Eaton,Bald eagle,EA H5
 01/27/2025,01/16/2025,Michigan,Mackinac,Bald eagle,EA H5
-01/27/2025,01/16/2025,Michigan,Washtenaw,Canada goose,EA H5
-01/27/2025,01/16/2025,Michigan,Jackson,Red-tailed hawk,EA H5
+01/27/2025,01/16/2025,Michigan,Washtenaw,Canada goose,EA/AM H5N1
+01/27/2025,01/16/2025,Michigan,Jackson,Red-tailed hawk,EA/AM H5N1
 01/27/2025,01/16/2025,Michigan,Marquette,Snowy owl,EA H5
-01/27/2025,01/16/2025,Michigan,Roscommon,Snowy owl,EA H5
+01/27/2025,01/16/2025,Michigan,Roscommon,Snowy owl,EA/AM H5N1
 01/27/2025,01/17/2025,New York,Bronx,Hooded merganser,EA H5
 01/27/2025,01/03/2025,Texas,Travis,Duck (unidentified),EA/AM H5N1
 01/27/2025,12/17/2024,Delaware,Kent,Green-winged teal,EA H5N1
@@ -9028,7 +9025,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/24/2025,12/30/2024,Ohio,Stark,Canada goose,EA/AM H5N1
 01/24/2025,12/30/2024,Ohio,Stark,Canada goose,EA/AM H5N1
 01/24/2025,01/15/2025,New York,Bronx,Merganser (unidentified),EA/AM H5N1
-01/24/2025,01/17/2025,Colorado,Mesa,Broad-winged hawk,EA H5
+01/24/2025,01/17/2025,Colorado,Mesa,Broad-winged hawk,EA/AM H5N1
 01/24/2025,10/09/2023,Alaska,Aleutians East,Northern pintail,EA H5N1
 01/24/2025,10/09/2023,Alaska,Aleutians East,Northern pintail,EA H5N1
 01/24/2025,10/09/2023,Alaska,Aleutians East,Northern pintail,EA H5N1
@@ -9869,7 +9866,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/17/2024,11/21/2024,Washington,Clark,American wigeon,EA H5 mixed
 12/17/2024,11/27/2024,Montana,Gallatin,Snow goose,EA H5
 12/17/2024,11/27/2024,Montana,Gallatin,Snow goose,EA H5N1
-12/17/2024,12/09/2024,Kansas,Reno,Pelican (unidentified),EA H5
+12/17/2024,12/09/2024,Kansas,Reno,Pelican (unidentified),EA/AM H5N1
 12/17/2024,12/03/2024,Nebraska,Lancaster,Canada goose,EA/AM H5N1
 12/17/2024,11/26/2024,Iowa,Jackson,Green-winged teal,EA H5N1
 12/17/2024,11/26/2024,Iowa,Jackson,Mallard,EA H5
@@ -10557,7 +10554,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/15/2024,11/05/2024,Oregon,Marion,Cackling goose,EA/AM H5N1
 11/15/2024,11/04/2024,Oregon,Marion,Great horned owl,EA/AM H5N1
 11/15/2024,10/27/2024,Oregon,Multnomah,Mallard,EA H5
-11/15/2024,11/12/2024,Washington,King,Red-breasted goose,EA H5
+11/15/2024,11/12/2024,Washington,King,Red-breasted goose,EA/AM H5N1
 11/15/2024,11/02/2024,Washington,Clark,Ring-necked duck,EA/AM H5N1
 11/15/2024,11/02/2024,Washington,Clark,American wigeon,EA/AM H5N1
 11/14/2024,10/17/2024,Washington,Jefferson,Green-winged teal,EA/AM H5N1
@@ -10903,7 +10900,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/20/2024,12/12/2023,Massachusetts,Middlesex,Great black-backed gull,EA/AM H5N1
 09/20/2024,12/12/2023,Massachusetts,Middlesex,Great black-backed gull,EA H5N5
 09/20/2024,12/12/2023,Massachusetts,Middlesex,Great black-backed gull,EA/AM H5N1
-09/20/2024,12/26/2023,New Mexico,Socorro,Northern shoveler,EA H5N1
+09/20/2024,12/26/2023,New Mexico,Socorro,Northern shoveler,EA/AM H5N1
 09/19/2024,12/23/2023,Oregon,Columbia,Mallard,EA H5N1
 09/19/2024,12/23/2023,Oregon,Columbia,Northern shoveler,EA H5N1
 09/19/2024,12/23/2023,Oregon,Columbia,Green-winged teal,EA H5N1
@@ -10950,8 +10947,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/17/2024,12/14/2023,Arizona,Yuma,Mallard,EA H5N1
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA/AM H5N1
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA H5N1
-09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA/AM H5N1
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA H5N1
+09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA/AM H5N1
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA/AM H5N1
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA H5
 09/17/2024,12/14/2023,Arizona,Yuma,American wigeon,EA H5N1
@@ -11122,8 +11119,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 09/05/2024,12/07/2023,Washington,Clark,Northern shoveler,EA H5N1
 09/05/2024,12/07/2023,Washington,Clark,Mallard,EA H5
 09/05/2024,12/07/2023,Washington,Clark,Green-winged teal,EA H5N1
-09/05/2024,12/13/2023,Colorado,Jefferson,Black-billed magpie,EA/AM H5N1
 09/05/2024,12/17/2023,Colorado,Denver,American crow,EA/AM H5N1
+09/05/2024,12/13/2023,Colorado,Jefferson,Black-billed magpie,EA/AM H5N1
 09/05/2024,12/09/2023,Mississippi,Lafayette,Ross's goose,EA H5N1
 09/05/2024,12/18/2023,Colorado,Larimer,Great horned owl,EA/AM H5N1
 09/05/2024,12/19/2023,Colorado,Larimer,Great horned owl,EA/AM H5N1
@@ -11946,7 +11943,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 03/04/2024,02/14/2024,Indiana,Vanderburgh,Canada goose,EA/AM H5N1
 03/04/2024,02/12/2024,New York,Suffolk,Merlin,EA/AM H5N1
 03/04/2024,02/16/2024,New York,Onondaga,American crow,EA/AM H5N1
-03/04/2024,02/15/2024,New Mexico,Chaves,Canada goose,EA H5N1
+03/04/2024,02/15/2024,New Mexico,Chaves,Canada goose,EA/AM H5N1
 03/04/2024,02/20/2024,Florida,Seminole,Black vulture,EA/AM H5N1
 03/04/2024,02/26/2024,New York,Tompkins,Canada goose,EA/AM H5N1
 03/04/2024,02/21/2024,Florida,Orange,Mute swan,EA/AM H5N1
@@ -11956,7 +11953,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 03/04/2024,02/18/2024,Rhode Island,Newport,Mallard,EA H5
 03/04/2024,02/18/2024,Rhode Island,Newport,American black duck,EA/AM H5N1
 03/04/2024,02/22/2024,New York,Kings,Mute swan,EA/AM H5N1
-03/04/2024,02/05/2023,Virginia,Spotsylvania,Bald eagle,EA H5N1
+03/04/2024,02/05/2023,Virginia,Spotsylvania,Bald eagle,EA/AM H5N1
 03/04/2024,04/08/2023,Ohio,Summit,Bald eagle,EA H5N1
 03/04/2024,Unknown,Colorado,Adams,Bald eagle,EA H5N1
 03/01/2024,12/12/2023,Washington,Kitsap,Western sandpiper,EA/AM H5N1
@@ -12099,42 +12096,42 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/21/2024,01/29/2024,Maine,Androscoggin,Mallard,EA H5N1
 02/21/2024,02/01/2024,Maine,Androscoggin,Mallard,EA H5N1
 02/21/2024,02/01/2024,Maine,Androscoggin,Mallard,EA H5N1
-02/21/2024,02/01/2024,Maine,Androscoggin,Mallard,EA H5N1
+02/21/2024,02/01/2024,Maine,Androscoggin,Mallard,EA/AM H5N1
 02/21/2024,02/02/2024,Massachusetts,Hampden,Mallard,EA H5N1
 02/21/2024,02/02/2024,Massachusetts,Hampden,Mallard,EA/AM H5N1
 02/21/2024,02/02/2024,Massachusetts,Hampden,Mallard,EA H5N1
 02/21/2024,01/30/2024,North Carolina,Pamlico,Green-winged teal,EA/AM H5N1
 02/21/2024,01/30/2024,North Carolina,Pamlico,Green-winged teal,EA H5N1
 02/21/2024,02/01/2024,Texas,Ector,Red-tailed hawk,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
-02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
+02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA H5N1
 02/16/2024,02/02/2024,New Hampshire,Sullivan,Mallard,EA/AM H5N1
@@ -12253,7 +12250,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 02/09/2024,01/17/2024,California,Contra Costa,Snow goose,EA/AM H5N1
 02/09/2024,01/17/2024,California,Contra Costa,Black-bellied plover,EA/AM H5N1
 02/09/2024,02/01/2024,New York,Onondaga,Red-tailed hawk,EA/AM H5N1
-02/09/2024,02/02/2024,Utah,Box Elder,Harris's hawk,EA H5N1
+02/09/2024,02/02/2024,Utah,Box Elder,Harris's hawk,EA/AM H5N1
 02/09/2024,01/26/2024,New York,Tompkins,Red-tailed hawk,EA/AM H5N1
 02/09/2024,01/28/2024,New York,Tompkins,Red-tailed hawk,EA/AM H5N1
 02/09/2024,01/30/2024,New York,Suffolk,Merlin,EA/AM H5N1
@@ -12390,14 +12387,14 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/29/2024,12/16/2023,Nevada,Mineral,Northern shoveler,EA H5
 01/29/2024,12/28/2023,South Carolina,Hampton,Bald eagle,EA H5N1
 01/29/2024,01/09/2024,South Carolina,Georgetown,Bonaparte's gull,EA H5N1
-01/29/2024,01/10/2024,South Carolina,Georgetown,Hooded merganser,EA H5N1
+01/29/2024,01/10/2024,South Carolina,Georgetown,Hooded merganser,EA/AM H5N1
 01/29/2024,12/05/2023,Oklahoma,Payne,Cackling goose,EA/AM H5N1
 01/29/2024,01/09/2024,Minnesota,Pine,Bald eagle,EA H5N1
-01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA H5N1
-01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA H5N1
-01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA H5N1
-01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA H5N1
-01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA H5N1
+01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA/AM H5N1
+01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA/AM H5N1 mixed
+01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA/AM H5N1 mixed
+01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA/AM H5N1
+01/29/2024,12/20/2023,South Carolina,Clarendon,Wood duck,EA/AM H5N1
 01/25/2024,01/17/2024,New Hampshire,Merrimack,Mallard,EA/AM H5N1
 01/25/2024,01/13/2024,North Carolina,Hyde,American wigeon,EA H5
 01/25/2024,01/09/2024,Maine,Penobscot,Mallard,EA H5N1
@@ -12434,13 +12431,13 @@ Date Detected,Collection Date,State,County,Species,Strain
 01/25/2024,12/11/2023,Kansas,Rooks,American white pelican,EA H5N1
 01/25/2024,12/15/2023,Kansas,Finney,Red-tailed hawk,EA H5N1
 01/25/2024,10/04/2023,Kansas,Finney,Great horned owl,EA H5N1
-01/25/2024,12/31/2023,Florida,Monroe,Bald eagle,EA H5N1
+01/25/2024,12/31/2023,Florida,Monroe,Bald eagle,EA/AM H5N1
 01/25/2024,12/23/2023,Georgia,Seminole,Wood duck,EA/AM H5N1
 01/25/2024,12/23/2023,Georgia,Emanuel,Wood duck,EA/AM H5N1
-01/25/2024,12/19/2023,North Carolina,Bertie,Canada goose,EA H5N1
-01/25/2024,12/21/2023,North Carolina,Hyde,Wood duck,EA H5N1
+01/25/2024,12/19/2023,North Carolina,Bertie,Canada goose,EA/AM H5N1
+01/25/2024,12/21/2023,North Carolina,Hyde,Wood duck,EA/AM H5N1
 01/25/2024,12/21/2023,North Carolina,Hyde,Canada goose,EA H5N1
-01/25/2024,01/04/2024,North Carolina,Carteret,Wood duck,EA H5N1
+01/25/2024,01/04/2024,North Carolina,Carteret,Wood duck,EA/AM H5N1
 01/25/2024,01/09/2024,New York,Columbia,Barred owl,EA/AM H5N1
 01/25/2024,01/12/2024,New York,Saratoga,Red-tailed hawk,EA/AM H5N1
 01/25/2024,01/16/2024,Colorado,Adams,Canada goose,EA H5
@@ -12839,11 +12836,11 @@ Date Detected,Collection Date,State,County,Species,Strain
 12/02/2023,11/20/2023,Colorado,Denver,Mallard,EA/AM H5N1
 12/02/2023,11/17/2023,Washington,Clallam,Sanderling,EA H5N1
 12/02/2023,11/10/2023,Washington,Clallam,Peregrine falcon,EA H5N1
-12/02/2023,11/06/2023,Washington,Clallam,Cackling goose,EA H5N1
+12/02/2023,11/06/2023,Washington,Clallam,Cackling goose,EA/AM H5N1
 12/02/2023,11/07/2023,Alaska,Kenai Peninsula,Bald eagle,EA/AM H5N1
-12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA H5N1
-12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA H5N1
-12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA H5N1
+12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA/AM H5N1
+12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA/AM H5N1
+12/02/2023,11/26/2023,Georgia,Clarke,Black vulture,EA/AM H5N1
 12/02/2023,11/20/2023,Minnesota,Carver,Canada goose,EA/AM H5N1
 12/02/2023,Unknown,Minnesota,Crow Wing,Bald eagle,EA H5N1
 12/02/2023,11/20/2023,Indiana,Starke,Swan (unidentified),EA/AM H5N1
@@ -13032,22 +13029,22 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/26/2023,11/12/2023,Kansas,Crawford,Green-winged teal,EA H5N1
 11/26/2023,11/13/2023,Illinois,St. Clair,Mallard,EA H5N1
 11/26/2023,11/12/2023,Kansas,Crawford,Northern pintail,EA H5N1
-11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA H5N1
+11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA/AM H5N1
 11/26/2023,11/04/2023,Ohio,Ottawa,Mallard,EA H5N1
 11/26/2023,11/04/2023,Ohio,Ottawa,Mallard,EA/AM H5N1
 11/26/2023,11/04/2023,Ohio,Ottawa,Mallard,EA H5N1
 11/26/2023,11/04/2023,Ohio,Ottawa,Mallard,EA H5N1
-11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA H5N1
+11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,Illinois,St. Clair,Ring-Necked Duck,EA H5N1
-11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA H5N1
-11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA H5N1
+11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA/AM H5N1
+11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,South Carolina,Aiken,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,South Carolina,Aiken,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,South Carolina,Aiken,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,South Carolina,Aiken,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,Illinois,St. Clair,Mallard,EA H5N1
 11/26/2023,11/13/2023,Illinois,St. Clair,Mallard,EA H5N1
-11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA H5N1
+11/26/2023,11/13/2023,South Carolina,Fairfield,Black vulture,EA/AM H5N1
 11/26/2023,11/13/2023,South Carolina,Aiken,Black vulture,EA/AM H5N1
 11/26/2023,11/04/2023,Iowa,Warren,Green-winged teal,EA/AM H5N1
 11/26/2023,11/04/2023,Iowa,Warren,Green-winged teal,EA H5N1
@@ -13056,8 +13053,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/26/2023,11/01/2023,California,Kern,Northern shoveler,EA H5N1
 11/26/2023,10/18/2023,Alaska,Anchorage,Mallard,EA H5N1
 11/26/2023,09/26/2023,Alaska,Anchorage,Mallard,EA H5N1
-11/26/2023,11/06/2023,Washington,Snohomish,Cackling goose,EA H5N1
-11/26/2023,11/07/2023,Idaho,Canyon,Snow goose,EA H5N1
+11/26/2023,11/06/2023,Washington,Snohomish,Cackling goose,EA/AM H5N1
+11/26/2023,11/07/2023,Idaho,Canyon,Snow goose,EA/AM H5N1
 11/26/2023,11/09/2023,Washington,Whatcom,Cackling goose,EA H5N1
 11/26/2023,11/14/2023,Florida,Volusia,Lesser scaup,EA H5N1
 11/26/2023,11/13/2023,Oregon,Marion,Cackling goose,EA H5N1
@@ -13069,18 +13066,18 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/26/2023,11/16/2023,Louisiana,East Baton Rouge,Cooper's hawk,EA H5N1
 11/26/2023,11/15/2023,Wyoming,Platte,Snow goose,EA/AM H5N1
 11/26/2023,11/17/2023,South Dakota,Beadle,Ross's goose,EA H5N1
-11/26/2023,10/30/2023,Tennessee,Lincoln,Black vulture,EA H5N1
-11/26/2023,10/30/2023,Tennessee,Lincoln,Black vulture,EA H5N1
+11/26/2023,10/30/2023,Tennessee,Lincoln,Black vulture,EA/AM H5N1
+11/26/2023,10/30/2023,Tennessee,Lincoln,Black vulture,EA/AM H5N1
 11/26/2023,11/11/2023,Minnesota,Winona,Peregrine falcon,EA/AM H5N1
 11/26/2023,11/15/2023,Minnesota,Hennepin,Red-tailed hawk,EA/AM H5N1
 11/26/2023,11/01/2023,California,Contra Costa,Duck (unidentified),EA/AM H5N1
-11/26/2023,11/01/2023,Texas,Denton,American white pelican,EA H5N1
-11/26/2023,11/13/2023,Kansas,Kearny,Cackling goose,EA H5N1
-11/26/2023,11/08/2023,Kansas,Lyon,Red-tailed hawk,EA H5N1
+11/26/2023,11/01/2023,Texas,Denton,American white pelican,EA/AM H5N1
+11/26/2023,11/13/2023,Kansas,Kearny,Cackling goose,EA/AM H5N1
+11/26/2023,11/08/2023,Kansas,Lyon,Red-tailed hawk,EA/AM H5N1
 11/26/2023,11/13/2023,Colorado,Weld,Canada goose,EA/AM H5N1
 11/26/2023,11/11/2023,Colorado,Weld,Double-crested cormorant,EA H5N1
-11/26/2023,11/16/2023,Colorado,Arapahoe,Cackling goose,EA H5N1
-11/26/2023,11/16/2023,Colorado,Boulder,Cackling goose,EA H5N1
+11/26/2023,11/16/2023,Colorado,Arapahoe,Cackling goose,EA/AM H5N1
+11/26/2023,11/16/2023,Colorado,Boulder,Cackling goose,EA/AM H5N1
 11/26/2023,11/11/2023,Washington,Skagit,Lesser scaup,EA H5
 11/24/2023,11/08/2023,Arizona,Maricopa,Osprey,EA/AM H5N1
 11/24/2023,10/31/2023,Arizona,Maricopa,Great horned owl,EA H5N1
@@ -13308,8 +13305,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/20/2023,10/27/2023,Iowa,Warren,Green-winged teal,EA/AM H5N1
 11/20/2023,10/28/2023,Illinois,Madison,Green-winged teal,EA H5
 11/20/2023,10/27/2023,Alaska,Juneau,American wigeon,EA H5N1
-11/20/2023,11/06/2023,Washington,Asotin,Canada goose,EA H5N1
-11/20/2023,11/06/2023,Washington,Lewis,Canada goose,EA H5N1
+11/20/2023,11/06/2023,Washington,Asotin,Canada goose,EA/AM H5N1
+11/20/2023,11/06/2023,Washington,Lewis,Canada goose,EA/AM H5N1
 11/20/2023,11/03/2023,Wyoming,Lincoln,Trumpeter swan,EA H5N1
 11/20/2023,11/08/2023,Iowa,Polk,American white pelican,EA/AM H5N1
 11/20/2023,11/08/2023,Iowa,Dubuque,Peregrine falcon,EA/AM H5N1
@@ -13325,10 +13322,10 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/20/2023,11/06/2023,Oregon,Lane,Red-tailed hawk,EA/AM H5N1
 11/20/2023,11/06/2023,Oregon,Clackamas,Cackling goose,EA/AM H5N1
 11/20/2023,11/07/2023,Oregon,Columbia,Canada goose,EA H5N1
-11/20/2023,10/31/2023,Oregon,Lane,Cackling goose,EA H5N1
-11/20/2023,11/07/2023,Oregon,Washington,Cackling goose,EA H5N1
-11/20/2023,11/07/2023,Oregon,Lane,Cackling goose,EA H5N1
-11/20/2023,11/08/2023,Arkansas,Craighead,Ross's goose,EA H5N1
+11/20/2023,10/31/2023,Oregon,Lane,Cackling goose,EA/AM H5N1
+11/20/2023,11/07/2023,Oregon,Washington,Cackling goose,EA/AM H5N1
+11/20/2023,11/07/2023,Oregon,Lane,Cackling goose,EA/AM H5N1
+11/20/2023,11/08/2023,Arkansas,Craighead,Ross's goose,EA/AM H5N1
 11/20/2023,11/05/2023,Minnesota,St. Louis,Bald eagle,EA H5N1
 11/20/2023,11/07/2023,Minnesota,St. Louis,Herring gull,EA/AM H5N1
 11/20/2023,11/08/2023,Colorado,Larimer,American crow,EA H5N1
@@ -13461,8 +13458,8 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/17/2023,01/26/2023,Missouri,St. Louis,Golden eagle,EA H5N1
 11/17/2023,11/01/2023,Michigan,Saginaw,Mallard,EA H5N1
 11/14/2023,10/31/2023,Colorado,Gunnison,Common raven,EA H5N1
-11/14/2023,10/27/2023,Louisiana,Cameron,Greater white-fronted goose,EA H5N1
-11/14/2023,10/27/2023,Louisiana,Cameron,Greater white-fronted goose,EA H5N1
+11/14/2023,10/27/2023,Louisiana,Cameron,Greater white-fronted goose,EA/AM H5N1
+11/14/2023,10/27/2023,Louisiana,Cameron,Greater white-fronted goose,EA/AM H5N1
 11/14/2023,11/02/2023,South Carolina,Lexington,Black vulture,EA/AM H5N1
 11/14/2023,11/02/2023,South Carolina,Lexington,Black vulture,EA/AM H5N1
 11/14/2023,11/02/2023,South Carolina,Lexington,Black vulture,EA/AM H5N1
@@ -13486,7 +13483,7 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/14/2023,10/25/2023,California,Yolo,Green-winged teal,EA H5N1
 11/14/2023,10/25/2023,California,Yolo,Gadwall,EA H5N1
 11/14/2023,11/04/2023,Colorado,Alamosa,Gadwall,EA H5N1
-11/14/2023,11/05/2023,Colorado,Alamosa,American wigeon,EA H5N1
+11/14/2023,11/05/2023,Colorado,Alamosa,American wigeon,EA/AM H5N1
 11/14/2023,11/05/2023,Colorado,Alamosa,Ruddy Duck,EA H5N1
 11/14/2023,09/11/2023,Idaho,Canyon,Mallard,EA/AM H5N1
 11/14/2023,09/11/2023,Idaho,Canyon,Mallard,EA/AM H5N1
@@ -13533,9 +13530,9 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/13/2023,10/29/2023,Illinois,Madison,Green-winged teal,EA/AM H5N1
 11/13/2023,10/28/2023,Indiana,Starke,Green-winged teal,EA H5N1
 11/13/2023,10/30/2023,Illinois,Macoupin,Northern shoveler,EA H5N1
-11/13/2023,10/31/2023,Oregon,Marion,Cackling goose,EA H5N1
-11/13/2023,11/01/2023,Oregon,Benton,Cackling goose,EA H5N1
-11/13/2023,11/06/2023,Oregon,Marion,Cackling goose,EA H5N1
+11/13/2023,10/31/2023,Oregon,Marion,Cackling goose,EA/AM H5N1
+11/13/2023,11/01/2023,Oregon,Benton,Cackling goose,EA/AM H5N1
+11/13/2023,11/06/2023,Oregon,Marion,Cackling goose,EA/AM H5N1
 11/13/2023,11/04/2023,Iowa,Polk,American white pelican,EA/AM H5N1
 11/13/2023,09/13/2023,Idaho,Canyon,Mallard,EA H5N1
 11/13/2023,09/13/2023,Idaho,Canyon,Mallard,EA H5N1
@@ -13586,10 +13583,10 @@ Date Detected,Collection Date,State,County,Species,Strain
 11/08/2023,10/27/2023,Delaware,Kent,Green-winged teal,EA H5N1
 11/08/2023,10/23/2023,Washington,Grant,Mallard,EA H5N1 mixed
 11/08/2023,10/23/2023,Washington,Grant,Wood duck,EA/AM H5N1
-11/08/2023,10/23/2023,Washington,Grant,Mallard,EA H5N1
+11/08/2023,10/23/2023,Washington,Grant,Mallard,EA/AM H5N1
 11/08/2023,10/27/2023,Oregon,Marion,Cackling goose,EA/AM H5N1
 11/08/2023,10/31/2023,Iowa,Marion,American white pelican,EA H5N1
-11/08/2023,10/31/2023,Iowa,Marion,Ring-billed gull,EA H5N1
+11/08/2023,10/31/2023,Iowa,Marion,Ring-billed gull,EA/AM H5N1
 11/08/2023,10/16/2023,Nevada,Elko,Great horned owl,EA/AM H5N1
 11/03/2023,10/29/2023,Iowa,Polk,American white pelican,EA/AM H5N1
 11/03/2023,10/29/2023,Iowa,Polk,American white pelican,EA/AM H5N1
@@ -13698,16 +13695,16 @@ Date Detected,Collection Date,State,County,Species,Strain
 10/27/2023,10/18/2023,North Dakota,Burleigh,Mallard,EA/AM H5N1
 10/27/2023,10/18/2023,North Dakota,Burleigh,Green-winged teal,EA H5N1
 10/27/2023,10/19/2022,Florida,Orange,Bald eagle,EA/AM H5N1
-10/27/2023,10/16/2023,Colorado,Larimer,Great horned owl,EA H5N1
+10/27/2023,10/16/2023,Colorado,Larimer,Great horned owl,EA/AM H5N1
 10/27/2023,10/05/2023,Oregon,Jackson,Goose (unidentified),EA/AM H5N1
 10/27/2023,10/15/2022,Georgia,Harris,Muscovy duck,EA/AM H5N1
 10/27/2023,10/15/2022,Georgia,Harris,Black vulture,EA/AM H5N1
 10/27/2023,10/23/2023,Utah,Cache,Swan (unidentified),EA H5N1
-10/27/2023,10/17/2023,Colorado,Larimer,Great horned owl,EA H5N1
+10/27/2023,10/17/2023,Colorado,Larimer,Great horned owl,EA/AM H5N1
 10/27/2023,10/08/2023,Minnesota,Dakota,Peregrine falcon,EA/AM H5N1
 10/27/2023,10/13/2023,Minnesota,Dakota,Peregrine falcon,EA/AM H5N1
 10/27/2023,10/14/2023,Montana,Teton,American wigeon,EA/AM H5N1
-10/27/2023,10/17/2023,Texas,Bexar,Peregrine falcon,EA H5N1
+10/27/2023,10/17/2023,Texas,Bexar,Peregrine falcon,EA/AM H5N1
 10/27/2023,10/24/2023,Oklahoma,Oklahoma,Swan (unidentified),EA/AM H5N1
 10/27/2023,10/14/2023,Montana,Teton,Blue-winged teal,EA H5N1
 10/27/2023,10/14/2023,Montana,Teton,Blue-winged teal,EA/AM H5N1
