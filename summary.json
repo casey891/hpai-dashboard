@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "poultry": {
   "since": "2022-02-08",
-  "latest": "2026-12-15",
-  "flocks": 2347,
-  "birds": 214583265,
+  "latest": "2026-12-16",
+  "flocks": 2348,
+  "birds": 214585725,
   "year": 2026,
-  "flocks_year": 361,
-  "birds_year": 29513607,
-  "flocks_30d": 36,
-  "birds_30d": 2578600,
+  "flocks_year": 362,
+  "birds_year": 29516067,
+  "flocks_30d": 35,
+  "birds_30d": 2578560,
   "states_30d": [
    {
     "state": "Florida",
@@ -33,8 +33,8 @@
    },
    {
     "state": "Montana",
-    "flocks": 2,
-    "birds": 77040
+    "flocks": 1,
+    "birds": 77000
    },
    {
     "state": "Pennsylvania",
@@ -57,18 +57,18 @@
     "birds": 150
    },
    {
-    "state": "Washington",
-    "flocks": 4,
-    "birds": 110
-   },
-   {
     "state": "North Dakota",
-    "flocks": 2,
-    "birds": 80
+    "flocks": 3,
+    "birds": 140
    },
    {
     "state": "Texas",
     "flocks": 1,
+    "birds": 50
+   },
+   {
+    "state": "Washington",
+    "flocks": 3,
     "birds": 50
    },
    {
@@ -100,9 +100,5 @@
  "mammals": {
   "latest": "2026-11-24",
   "detections": 835
- },
- "egg_price": {
-  "date": "2026-12-16",
-  "dollars_per_dozen": 0.84
  }
 }

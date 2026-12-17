@@ -4,8 +4,8 @@ tableau_export.py — Export APHIS Tableau detail tables as UTF-16 crosstab CSVs
 
 The poultry and livestock detail tables are not reachable over plain HTTP: the
 Tableau crosstab export only works inside a live vizql session, which the server
-creates when a browser actually boots the dashboard. So we drive a headless
-Chromium through the same "Download Data" dialog a person would use.
+creates when a browser actually boots the dashboard. So we drive headless Google
+Chrome through the same "Download Data" dialog a person would use.
 
 Each export is validated before it replaces the file on disk, so a failed or
 truncated download never clobbers a known-good local copy.
@@ -125,7 +125,10 @@ def export_one(key, out_dir, headed=False, timeout_ms=90_000):
     print(f"    sheet: {cfg['sheet']}")
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=not headed, args=_host_resolver_args())
+        # Use the installed Google Chrome, which updates itself; Playwright's own
+        # Chromium never does. Playwright also turns the sandbox off by default.
+        browser = p.chromium.launch(channel="chrome", chromium_sandbox=True,
+                                    headless=not headed, args=_host_resolver_args())
         ctx = browser.new_context(accept_downloads=True,
                                   viewport={"width": 1600, "height": 1200})
         page = ctx.new_page()
