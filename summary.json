@@ -100,5 +100,9 @@
  "mammals": {
   "latest": "2026-11-24",
   "detections": 835
+ },
+ "egg_price": {
+  "date": "2026-12-17",
+  "dollars_per_dozen": 0.71
  }
 }
