@@ -65,6 +65,12 @@ header .sub{color:#939598;font-size:.8rem;margin-top:2px}
 .card .sub{font-size:.78rem;color:#939598;margin-bottom:12px}
 .card-source{font-size:.68rem;color:#939598;margin-top:10px}
 .card-source a{color:#939598;text-decoration:underline}
+.more-data{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin-top:14px;padding:12px 16px;background:#f0f4f8;border-radius:8px}
+.more-data p{flex:1 1 320px;font-size:.8rem;color:#013046}
+.more-data strong{font-weight:600}
+.more-data a{flex-shrink:0;padding:7px 14px;border-radius:6px;background:#013046;color:#fff;font-size:.78rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.more-data a:hover{background:#0a4a68}
+.more-data a:focus-visible{outline:2px solid #1F9EBC;outline-offset:2px}
 footer{text-align:center;padding:14px;color:#A7A9AC;font-size:.7rem}
 .up{color:#F6851F}.dn{color:#1F9EBC}
 /* range buttons */
@@ -273,6 +279,10 @@ __HEATMAP_CARD__
     </div>
     <canvas id="cEgg"></canvas>
     <div class="card-source">Chart: Innovate Animal Ag · Source: <a href="https://mymarketnews.ams.usda.gov/viewReport/2843" target="_blank">USDA AMS</a></div>
+    <div class="more-data">
+      <p><strong>Looking for more egg industry data?</strong> Our Egg Chartbook covers layer flock size, cage-free share, egg production, retail prices, feed costs, and trade.</p>
+      <a href="https://innovateanimalag.org/egg-chartbook" target="_blank" rel="noopener">View the Egg Chartbook &rarr;</a>
+    </div>
   </div>
   <div class="card">
     <h2>Poultry Detection Details</h2>
@@ -899,6 +909,7 @@ function initDashboard(){
     document.addEventListener('click',e=>{
       const msLink=e.target.closest('.ms-panel a');
       if(msLink){const panel=msLink.closest('.ms-panel');track('filter',panelToChart(panel)||panel.id);return;}
+      if(e.target.closest('.more-data a')){track('egg_chartbook_link','click');return;}
       const b=e.target.closest('.tab-btn,.rbtn,.tbl-pager button');if(!b)return;
       if(b.classList.contains('tab-btn')){track('tab',b.dataset.tab);return;}
       const pager=b.closest('.tbl-pager');

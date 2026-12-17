@@ -7,10 +7,11 @@ import csv
 import json
 import os
 import sys
+import time
 from collections import defaultdict
 from datetime import datetime, timedelta
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 
 
 # ── Shared date parser ─────────────────────────────────────────────────────
@@ -32,20 +33,40 @@ MARS_REPORT = "2843"
 MARS_KEY = os.environ.get("MARS_API_KEY", "")
 
 
+MARS_ATTEMPTS = 4          # the API often returns HTTP 500 for a few seconds at a time
+EGG_REFETCH_DAYS = 30      # re-read recent days so USDA's revisions are picked up
+EGG_FIRST_DATE = datetime(2022, 1, 1)
+
+
 def _mars_get(url):
     req = Request(url)
     req.add_header("Authorization", "Basic " + base64.b64encode(f"{MARS_KEY}:".encode()).decode())
     req.add_header("Accept", "application/json")
-    with urlopen(req, timeout=60) as r:
-        return json.loads(r.read().decode())
+    for attempt in range(1, MARS_ATTEMPTS + 1):
+        try:
+            with urlopen(req, timeout=60) as r:
+                return json.loads(r.read().decode())
+        except Exception as e:
+            # A 4xx (bad key, bad query) won't fix itself; anything else might.
+            if isinstance(e, HTTPError) and e.code < 500 and e.code != 429:
+                raise
+            if attempt == MARS_ATTEMPTS:
+                raise
+            print(f"{e}, retrying ...", end=" ", flush=True)
+            time.sleep(5 * 2 ** (attempt - 1))
 
 
 def fetch_egg_prices(start, end):
-    """Fetch daily VWAP for Caged Large (National) from MARS API. Returns dict date->$/dz."""
+    """Fetch daily VWAP for Caged Large (National) from MARS API.
+
+    Returns (prices, failures): prices is ISO date -> $/dz, and failures lists
+    the date ranges that could not be fetched.
+    """
     if not MARS_KEY:
         print("  WARNING: MARS_API_KEY not set, skipping egg prices")
-        return {}
+        return {}, ["MARS_API_KEY not set"]
     caged = defaultdict(lambda: {"pv": 0.0, "v": 0})
+    failures = []
     cur = start
     while cur < end:
         chunk_end = min(cur + timedelta(days=180), end)
@@ -54,8 +75,9 @@ def fetch_egg_prices(start, end):
         print(f"  Egg prices: {cur.date()} → {chunk_end.date()} ...", end=" ", flush=True)
         try:
             sections = _mars_get(url)
-        except (HTTPError, URLError, Exception) as e:
+        except Exception as e:
             print(f"WARN: {e}")
+            failures.append(f"{cur.date()} to {chunk_end.date()}: {e}")
             cur = chunk_end + timedelta(days=1)
             continue
 
@@ -66,7 +88,7 @@ def fetch_egg_prices(start, end):
                 if r.get("class") != "Large" or not r.get("wtd_avg_price") or not r.get("volume"):
                     continue
                 if r.get("environment") == "Caged" and r.get("origin") == "National":
-                    d = r["report_date"]
+                    d = datetime.strptime(r["report_date"], "%m/%d/%Y").strftime("%Y-%m-%d")
                     p = float(r["wtd_avg_price"])
                     v = int(r["volume"])
                     caged[d]["pv"] += p * v
@@ -77,7 +99,41 @@ def fetch_egg_prices(start, end):
         cur = chunk_end + timedelta(days=1)
 
     # Convert cents/dozen → $/dozen
-    return {d: round(a["pv"] / a["v"] / 100, 2) for d, a in caged.items() if a["v"] > 0}
+    return {d: round(a["pv"] / a["v"] / 100, 2) for d, a in caged.items() if a["v"] > 0}, failures
+
+
+def load_egg_history(path):
+    """Read the saved price history (ISO date -> $/dz); empty if there is none."""
+    try:
+        with open(path, newline="") as f:
+            return {r["Date"]: float(r["Dollars Per Dozen"]) for r in csv.DictReader(f)}
+    except FileNotFoundError:
+        return {}
+
+
+def save_egg_history(path, prices):
+    with open(path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["Date", "Dollars Per Dozen"])
+        w.writerows((d, f"{prices[d]:.2f}") for d in sorted(prices))
+
+
+def update_egg_prices(path, today, start=None):
+    """Bring the saved history up to date and return (prices, failures).
+
+    The history only ever gains or revises days: when the API is down, the
+    chart keeps every price already saved instead of losing them.
+    """
+    history = load_egg_history(path)
+    if start is None:
+        start = EGG_FIRST_DATE
+        if history:
+            start = datetime.strptime(max(history), "%Y-%m-%d") - timedelta(days=EGG_REFETCH_DAYS)
+    fresh, failures = fetch_egg_prices(start, today)
+    if fresh:
+        history.update(fresh)
+        save_egg_history(path, history)
+    return history, failures
 
 
 # ── HPAI CSV parser ────────────────────────────────────────────────────────

@@ -21,7 +21,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from parsers import (
-    fetch_egg_prices, parse_hpai_csv, parse_livestock_csv,
+    load_egg_history, update_egg_prices, parse_hpai_csv, parse_livestock_csv,
     parse_mammals_csv, parse_wild_birds_csv,
 )
 from geo import HAS_ADDFIPS, build_fips_lookup, aggregate_county_detections, compress_map_data
@@ -32,10 +32,6 @@ from template import (
 
 
 # ── Aggregation ─────────────────────────────────────────────────────────────
-
-def _parse_mars_date(d):
-    return datetime.strptime(d, "%m/%d/%Y")
-
 
 def build_data(events, caged_prices, livestock=None, mammals=None, wild_birds=None, livestock_updated=None):
     # Monthly HPAI aggregates
@@ -57,11 +53,10 @@ def build_data(events, caged_prices, livestock=None, mammals=None, wild_birds=No
 
     total_inf = [sum(inf_m[m].values()) for m in months]
 
-    # Egg prices — already in $/dozen
-    all_raw_dates = sorted(caged_prices.keys(), key=lambda d: _parse_mars_date(d))
-    egg_dates_display = [_parse_mars_date(d).strftime("%b %d, %Y") for d in all_raw_dates]
-    egg_dates_iso = [_parse_mars_date(d).strftime("%Y-%m-%d") for d in all_raw_dates]
-    caged_vals = [caged_prices[d] for d in all_raw_dates]
+    # Egg prices — ISO date -> $/dozen
+    egg_dates_iso = sorted(caged_prices)
+    egg_dates_display = [datetime.strptime(d, "%Y-%m-%d").strftime("%b %d, %Y") for d in egg_dates_iso]
+    caged_vals = [caged_prices[d] for d in egg_dates_iso]
 
     # KPIs
     latest_price = caged_vals[-1] if caged_vals else None
@@ -489,8 +484,8 @@ def main():
     ap = argparse.ArgumentParser(description="Build HPAI dashboard HTML")
     ap.add_argument("-o", "--output", default="index.html", help="Output HTML path")
     ap.add_argument("--egg-start", default=None,
-                    help="Start date for egg prices (YYYY-MM-DD). Default: 2022-01-01")
-    ap.add_argument("--no-prices", action="store_true", help="Skip egg price fetch")
+                    help="Re-fetch egg prices from this date (YYYY-MM-DD). Default: 30 days before the newest saved price")
+    ap.add_argument("--no-prices", action="store_true", help="Skip egg price fetch (use saved prices)")
     ap.add_argument("--no-download", action="store_true",
                     help="Skip downloading fresh data (use existing CSVs)")
     ap.add_argument("--livestock", default="Table Details by Date.csv",
@@ -596,17 +591,26 @@ def main():
     print("Exporting clean CSVs...")
     export_clean_csvs(data_dir, events, livestock=livestock, mammals=mammals, wild_birds=wild_birds)
 
-    # 3. Fetch egg prices
-    caged_prices = {}
-    if not args.no_prices:
-        today = datetime.today()
-        start = datetime.strptime(args.egg_start, "%Y-%m-%d") if args.egg_start else datetime(2022, 1, 1)
+    # 3. Egg prices: saved history plus whatever is new from the MARS API
+    egg_path = data_dir / "egg_prices.csv"
+    if args.no_prices:
+        caged_prices = load_egg_history(egg_path)
+    else:
+        start = datetime.strptime(args.egg_start, "%Y-%m-%d") if args.egg_start else None
         print("Fetching egg prices from MARS API...")
-        try:
-            caged_prices = fetch_egg_prices(start, today)
-            print(f"  {len(caged_prices)} trading days")
-        except Exception as e:
-            print(f"  WARNING: Could not fetch egg prices: {e}")
+        caged_prices, egg_failures = update_egg_prices(egg_path, today, start)
+        if egg_failures:
+            print("  WARNING: Could not refresh egg prices; using saved history")
+    print(f"  {len(caged_prices)} trading days")
+
+    # One failed fetch is routine and costs nothing, so alert only once prices
+    # are actually old. Longest normal gap between reports: 4 days.
+    if not caged_prices:
+        stale_details.append("egg prices: none available")
+    else:
+        newest = datetime.strptime(max(caged_prices), "%Y-%m-%d")
+        if (today - newest).days > 7:
+            stale_details.append(f"egg prices: newest {newest:%b %d, %Y} ({(today - newest).days} days old)")
 
     # 4. Build heatmap data (FIPS county mapping)
     if HAS_ADDFIPS:

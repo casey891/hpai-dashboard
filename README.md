@@ -42,13 +42,13 @@ everyday browser or its logins.
 
 ### Egg prices (MARS API)
 
-Wholesale egg prices are fetched from the USDA MARS API at build time. Set your API key as an environment variable:
+Wholesale egg prices come from the USDA MARS API. The history is saved in `data/egg_prices.csv`; each build re-reads the last 30 days and adds to it, so an API outage never removes prices from the chart. Set your API key as an environment variable:
 
 ```bash
 export MARS_API_KEY="your-key-here"
 ```
 
-If `MARS_API_KEY` is not set, egg prices will be skipped automatically. You can also skip them explicitly with `--no-prices`.
+If `MARS_API_KEY` is not set, or with `--no-prices`, the build uses the saved prices. Prices more than 7 days old raise the daily job's alert.
 
 ## Usage
 
