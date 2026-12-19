@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "poultry": {
   "since": "2022-02-08",
   "latest": "2026-12-17",
@@ -8,8 +8,8 @@
   "year": 2026,
   "flocks_year": 365,
   "birds_year": 29539717,
-  "flocks_30d": 35,
-  "birds_30d": 687910,
+  "flocks_30d": 34,
+  "birds_30d": 687890,
   "states_30d": [
    {
     "state": "South Dakota",
@@ -48,8 +48,8 @@
    },
    {
     "state": "Oregon",
-    "flocks": 3,
-    "birds": 220
+    "flocks": 2,
+    "birds": 200
    },
    {
     "state": "Kansas",
@@ -95,7 +95,7 @@
   "since": "2022-01-12",
   "latest": "2026-12-16",
   "detections": 21365,
-  "detections_30d": 463
+  "detections_30d": 457
  },
  "mammals": {
   "latest": "2026-11-24",
