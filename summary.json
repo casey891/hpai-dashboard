@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "poultry": {
   "since": "2022-02-08",
   "latest": "2026-12-22",
@@ -93,7 +93,7 @@
   "since": "2022-01-12",
   "latest": "2026-12-22",
   "detections": 21445,
-  "detections_30d": 497
+  "detections_30d": 426
  },
  "mammals": {
   "latest": "2026-12-14",
