@@ -1,30 +1,25 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "poultry": {
   "since": "2022-02-08",
-  "latest": "2026-12-30",
-  "flocks": 2376,
-  "birds": 215402053,
-  "year": 2026,
-  "flocks_year": 390,
-  "birds_year": 30332395,
-  "flocks_30d": 47,
-  "birds_30d": 1190708,
+  "latest": "2026-12-31",
+  "flocks": 2381,
+  "birds": 215440723,
+  "year": 2027,
+  "flocks_year": 0,
+  "birds_year": 0,
+  "flocks_30d": 51,
+  "birds_30d": 1152378,
   "states_30d": [
    {
     "state": "South Dakota",
-    "flocks": 19,
-    "birds": 903850
-   },
-   {
-    "state": "Montana",
-    "flocks": 2,
-    "birds": 77008
+    "flocks": 21,
+    "birds": 903870
    },
    {
     "state": "Utah",
     "flocks": 2,
-    "birds": 72700
+    "birds": 111200
    },
    {
     "state": "Kentucky",
@@ -57,12 +52,17 @@
     "birds": 170
    },
    {
+    "state": "Nebraska",
+    "flocks": 3,
+    "birds": 150
+   },
+   {
     "state": "North Dakota",
     "flocks": 3,
     "birds": 140
    },
    {
-    "state": "Nebraska",
+    "state": "Texas",
     "flocks": 2,
     "birds": 90
    },
@@ -85,6 +85,11 @@
     "state": "Wisconsin",
     "flocks": 1,
     "birds": 20
+   },
+   {
+    "state": "Montana",
+    "flocks": 1,
+    "birds": 8
    }
   ]
  },
@@ -92,7 +97,7 @@
   "since": "2024-03-25",
   "latest": "2026-12-03",
   "herds": 1240,
-  "herds_year": 149,
+  "herds_year": 0,
   "herds_30d": 1,
   "states": 22,
   "states_30d": [
@@ -103,7 +108,7 @@
   "since": "2022-01-12",
   "latest": "2026-12-30",
   "detections": 21517,
-  "detections_30d": 451
+  "detections_30d": 439
  },
  "mammals": {
   "latest": "2026-12-14",
